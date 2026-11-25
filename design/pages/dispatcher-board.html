@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>调度看板 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="side side-disp">
+    <div class="logo"><span class="lg">WX</span>维修工单平台</div>
+    <div class="grp">调度</div>
+    <a class="mi on" href="dispatcher-board.html"><i class="ic ic-dashboard"></i>调度看板</a>
+    <a class="mi" href="dispatcher-orders.html"><i class="ic ic-order"></i>工单派单</a>
+    <a class="mi" href="dispatcher-technicians.html"><i class="ic ic-technician"></i>师傅管理</a>
+    <a class="mi" href="dispatcher-revisit.html"><i class="ic ic-revisit"></i>返修回访</a>
+    <a class="mi" href="dispatcher-reports.html"><i class="ic ic-report"></i>统计报表</a>
+    <div class="side-foot">
+      <div class="nm">郑维</div>
+      <div class="who">dispatcher01 · 调度员</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">调度 / <b>调度看板</b></div>
+      <div class="sp"></div>
+      <a class="tb-btn" href="admin-notices.html" title="公告"><i class="ic ic-notice"></i></a>
+      <div class="me"><span class="av">郑</span>郑维</div>
+    </div>
+
+    <div class="page">
+      <div class="phead">
+        <div><h1>调度看板</h1><p>今天需要处理的事都在这页 · 2026-11-03 10:45 更新</p></div>
+        <div class="sp"></div>
+        <a class="btn btn-primary" href="dispatcher-orders.html">去派单</a>
+      </div>
+
+      <div class="alert a-warn" style="margin-bottom:16px">
+        <i class="ic ic-visit"></i>
+        <span class="grow">有 2 张紧急工单超过 2 小时未接单，系统已自动改派一次，请人工确认。</span>
+        <a class="btn-text" href="dispatcher-orders.html">查看</a>
+      </div>
+
+      <div class="dash">
+        <div class="mcard s3">
+          <div class="lb"><i class="ic ic-order"></i>待派单</div>
+          <div class="vl vl-accent">6</div>
+          <div class="ft">紧急 2 单 · 最早等待 3 小时</div>
+        </div>
+        <div class="mcard s3">
+          <div class="lb"><i class="ic ic-technician"></i>在岗师傅</div>
+          <div class="vl">6 / 8</div>
+          <div class="ft">2 人休息 · 平均在手 1.8 单</div>
+        </div>
+        <div class="mcard s3">
+          <div class="lb"><i class="ic ic-quote"></i>报价待确认</div>
+          <div class="vl vl-warn">4</div>
+          <div class="ft">其中 1 单已超 24 小时</div>
+        </div>
+        <div class="mcard s3">
+          <div class="lb"><i class="ic ic-revisit"></i>7 天内返修</div>
+          <div class="vl">3</div>
+          <div class="ft">自动免上门费 ¥30 · 待安排</div>
+        </div>
+
+        <div class="card s7">
+          <div class="card-h"><h2>待派单工单</h2><span class="sub">按紧急度与等待时长排序</span>
+            <div class="sp"></div><a class="btn-text" href="dispatcher-orders.html">全部 →</a></div>
+
+          <div style="display:grid;gap:12px">
+            <div class="ocard urgent">
+              <div class="l1"><span class="no">WX202611031021453301</span>
+                <span class="tag t-yellow">待派单</span><span class="tag t-orange">加急</span>
+                <span class="sp"></span><span class="xs dim">10:21 提交</span></div>
+              <div class="ttl">空调不制冷 · 挂机 1.5 匹</div>
+              <div class="meta"><span><i class="ic ic-visit"></i> 浦东新区 花木路</span>
+                <span>沈女士 · 138****6021</span><span>期望 10-29 上午</span></div>
+              <div class="l4"><span style="color:#B8433A">已等待 24 分钟，紧急工单需 2 小时内接单</span>
+                <span class="sp"></span>
+                <a class="btn btn-ghost btn-sm" href="dispatcher-order-detail.html">详情</a>
+                <a class="btn btn-primary btn-sm" href="dispatcher-orders.html">派单</a></div>
+            </div>
+
+            <div class="ocard urgent">
+              <div class="l1"><span class="no">WX202611030918401526</span>
+                <span class="tag t-yellow">待派单</span><span class="tag t-orange">加急</span>
+                <span class="sp"></span><span class="xs dim">09:18 提交</span></div>
+              <div class="ttl">热水器不出热水 · 燃气 16L</div>
+              <div class="meta"><span><i class="ic ic-visit"></i> 徐汇区 田林路</span>
+                <span>李女士 · 138****7734</span><span>期望 10-28 全天</span></div>
+              <div class="l4"><span style="color:#B8433A">已等待 1 小时 27 分 · 已自动改派 1 次</span>
+                <span class="sp"></span>
+                <a class="btn btn-ghost btn-sm" href="dispatcher-order-detail.html">详情</a>
+                <a class="btn btn-primary btn-sm" href="dispatcher-orders.html">派单</a></div>
+            </div>
+
+            <div class="ocard">
+              <div class="l1"><span class="no">WX202611030847126640</span>
+                <span class="tag t-yellow">待派单</span>
+                <span class="sp"></span><span class="xs dim">08:47 提交</span></div>
+              <div class="ttl">冰箱不制冷 · 对开门 550L</div>
+              <div class="meta"><span><i class="ic ic-visit"></i> 静安区 大宁路</span>
+                <span>王先生 · 138****2290</span><span>期望 10-30 下午</span></div>
+              <div class="l4"><span>已等待 1 小时 58 分</span>
+                <span class="sp"></span>
+                <a class="btn btn-ghost btn-sm" href="dispatcher-order-detail.html">详情</a>
+                <a class="btn btn-primary btn-sm" href="dispatcher-orders.html">派单</a></div>
+            </div>
+
+            <div class="ocard">
+              <div class="l1"><span class="no">WX202611030800338812</span>
+                <span class="tag t-yellow">待派单</span>
+                <span class="sp"></span><span class="xs dim">08:00 提交</span></div>
+              <div class="ttl">洗衣机脱水异响 · 滚筒 10kg</div>
+              <div class="meta"><span><i class="ic ic-visit"></i> 闵行区 莘庄</span>
+                <span>陈女士 · 138****4417</span><span>期望 10-31 上午</span></div>
+              <div class="l4"><span>已等待 2 小时 45 分</span>
+                <span class="sp"></span>
+                <a class="btn btn-ghost btn-sm" href="dispatcher-order-detail.html">详情</a>
+                <a class="btn btn-primary btn-sm" href="dispatcher-orders.html">派单</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card s5">
+          <div class="card-h"><h2>师傅在岗状态</h2><div class="sp"></div>
+            <a class="btn-text" href="dispatcher-technicians.html">管理 →</a></div>
+          <table class="tb">
+            <thead><tr><th>师傅</th><th>技能</th><th class="r">在手</th><th>状态</th></tr></thead>
+            <tbody>
+              <tr><td>陈志强</td><td class="sm muted">空调 / 冰箱</td><td class="r num">2</td>
+                <td><span class="tag t-green">可接单</span></td></tr>
+              <tr><td>王海</td><td class="sm muted">热水器 / 洗衣机</td><td class="r num">3</td>
+                <td><span class="tag t-yellow">接近饱和</span></td></tr>
+              <tr><td>李国栋</td><td class="sm muted">空调 / 小家电</td><td class="r num">1</td>
+                <td><span class="tag t-green">可接单</span></td></tr>
+              <tr><td>赵鹏</td><td class="sm muted">冰箱 / 洗衣机</td><td class="r num">2</td>
+                <td><span class="tag t-green">可接单</span></td></tr>
+              <tr><td>周建</td><td class="sm muted">热水器</td><td class="r num">0</td>
+                <td><span class="tag t-green">空闲</span></td></tr>
+              <tr><td>孙磊</td><td class="sm muted">空调</td><td class="r num">0</td>
+                <td><span class="tag t-gray">休息</span></td></tr>
+            </tbody>
+          </table>
+
+          <div class="card-h mt20"><h2 style="font-size:15px">超时与异常</h2></div>
+          <div class="tl">
+            <div class="it first"><div class="tm">10:42</div>
+              <div class="tx">紧急工单 WX202611030918401526 超过 1 小时未接单，已自动改派给王海</div></div>
+            <div class="it"><div class="tm">10:05</div>
+              <div class="tx">工单 WX202611021640120578 报价超 24 小时未确认，已提醒客户沈女士</div></div>
+            <div class="it"><div class="tm">09:30</div>
+              <div class="tx">备件「镁棒 MG-220」库存 4 件低于预警线 6 件，已通知仓库</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

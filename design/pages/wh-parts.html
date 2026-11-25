@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>备件库存 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+<style>.overlay{display:none}.overlay.show{display:grid}</style>
+</head>
+<body>
+<div class="layout">
+  <aside class="side side-wh">
+    <div class="logo"><span class="lg">WX</span>维修工单平台</div>
+    <div class="grp">仓库</div>
+    <a class="mi" href="wh-board.html"><i class="ic ic-dashboard"></i>仓库看板</a>
+    <a class="mi on" href="wh-parts.html"><i class="ic ic-stock"></i>备件库存</a>
+    <a class="mi" href="wh-logs.html"><i class="ic ic-log"></i>出入库流水</a>
+    <div class="side-foot">
+      <div class="nm">何美玲</div>
+      <div class="who">warehouse01 · 仓库管理员</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">仓库 / <b>备件库存</b></div>
+      <div class="sp"></div>
+      <a class="tb-btn" href="admin-notices.html"><i class="ic ic-notice"></i></a>
+      <div class="me"><span class="av">何</span>何美玲</div>
+    </div>
+
+    <div class="page">
+      <div class="phead">
+        <div><h1>备件库存</h1><p>14 种备件 · 库存总量 982 件 · 低于预警 2 项</p></div>
+        <div class="sp"></div>
+        <button class="btn btn-ghost" onclick="document.getElementById('box').classList.add('show')">盘点</button>
+        <button class="btn btn-primary" onclick="document.getElementById('box').classList.add('show')">备件入库</button>
+      </div>
+
+      <div class="card">
+        <div class="filters">
+          <input class="inp" placeholder="备件名称 / 型号" style="min-width:200px">
+          <select class="sel"><option>全部类别</option><option>压缩机件</option><option>电气件</option>
+            <option>水路件</option><option>耗材</option></select>
+          <select class="sel"><option>全部状态</option><option>充足</option><option>低于预警</option></select>
+          <button class="btn btn-ghost">查询</button>
+          <button class="btn btn-ghost">重置</button>
+        </div>
+
+        <table class="tb">
+          <thead><tr><th>备件名称</th><th>型号</th><th>类别</th><th>适用设备</th>
+            <th class="r">进价</th><th class="r">售价</th><th class="r">库存</th><th class="r">预警线</th>
+            <th>状态</th><th class="op">操作</th></tr></thead>
+          <tbody>
+            <tr><td>压缩机启动电容</td><td class="mono sm muted">CD-35uF</td><td class="sm">电气件</td>
+              <td class="sm muted">空调</td><td class="r num">¥72.00</td><td class="r num">¥120.00</td>
+              <td class="r num">18</td><td class="r num">10</td>
+              <td><span class="tag t-green">充足</span></td>
+              <td class="op"><a class="btn-text" href="#">入库</a>　<a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td>空调冷媒 R32</td><td class="mono sm muted">R32-1KG</td><td class="sm">耗材</td>
+              <td class="sm muted">空调</td><td class="r num">¥38.00</td><td class="r num">¥65.00</td>
+              <td class="r num">12</td><td class="r num">8</td>
+              <td><span class="tag t-green">充足</span></td>
+              <td class="op"><a class="btn-text" href="#">入库</a>　<a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td>镁棒</td><td class="mono sm muted">MG-220</td><td class="sm">水路件</td>
+              <td class="sm muted">热水器</td><td class="r num">¥26.00</td><td class="r num">¥45.00</td>
+              <td class="r num" style="color:#B8433A;font-weight:500">4</td><td class="r num">6</td>
+              <td><span class="tag t-red">低于预警</span></td>
+              <td class="op"><a class="btn-text" href="#">入库</a>　<a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td>漏电保护器</td><td class="mono sm muted">LC-16A</td><td class="sm">电气件</td>
+              <td class="sm muted">热水器</td><td class="r num">¥34.00</td><td class="r num">¥58.00</td>
+              <td class="r num" style="color:#B8433A;font-weight:500">3</td><td class="r num">8</td>
+              <td><span class="tag t-red">低于预警</span></td>
+              <td class="op"><a class="btn-text" href="#">入库</a>　<a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td>冰箱温控器</td><td class="mono sm muted">WK-320</td><td class="sm">电气件</td>
+              <td class="sm muted">冰箱</td><td class="r num">¥52.00</td><td class="r num">¥88.00</td>
+              <td class="r num">24</td><td class="r num">10</td>
+              <td><span class="tag t-green">充足</span></td>
+              <td class="op"><a class="btn-text" href="#">入库</a>　<a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td>排水泵</td><td class="mono sm muted">DP-10</td><td class="sm">水路件</td>
+              <td class="sm muted">洗衣机</td><td class="r num">¥86.00</td><td class="r num">¥132.00</td>
+              <td class="r num">9</td><td class="r num">6</td>
+              <td><span class="tag t-green">充足</span></td>
+              <td class="op"><a class="btn-text" href="#">入库</a>　<a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td>门封条（滚筒）</td><td class="mono sm muted">GS-10KG</td><td class="sm">耗材</td>
+              <td class="sm muted">洗衣机</td><td class="r num">¥44.00</td><td class="r num">¥76.00</td>
+              <td class="r num">15</td><td class="r num">8</td>
+              <td><span class="tag t-green">充足</span></td>
+              <td class="op"><a class="btn-text" href="#">入库</a>　<a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td>压缩机</td><td class="mono sm muted">YS-1.5P</td><td class="sm">压缩机件</td>
+              <td class="sm muted">空调</td><td class="r num">¥560.00</td><td class="r num">¥820.00</td>
+              <td class="r num">6</td><td class="r num">4</td>
+              <td><span class="tag t-green">充足</span></td>
+              <td class="op"><a class="btn-text" href="#">入库</a>　<a class="btn-text" href="#">编辑</a></td></tr>
+          </tbody>
+        </table>
+
+        <div class="pager"><span>共 14 条</span>
+          <div class="pg"><a class="on" href="#">1</a><a href="#">2</a></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="box">
+  <div class="modal" style="width:460px">
+    <h3>备件入库</h3>
+    <p>入库后库存立即增加，并在出入库流水中生成一条记录。</p>
+    <div class="form mt16">
+      <div class="frow" style="grid-template-columns:76px 1fr">
+        <div class="lb">备件</div>
+        <div class="ctl"><select class="sel"><option>镁棒 · MG-220（当前 4）</option>
+          <option>漏电保护器 · LC-16A（当前 3）</option>
+          <option>压缩机启动电容 · CD-35uF（当前 18）</option></select></div>
+      </div>
+      <div class="frow" style="grid-template-columns:76px 1fr">
+        <div class="lb">入库数量</div>
+        <div class="ctl"><input class="inp" value="20" placeholder="请输入数量">
+          <div class="hint">入库后库存 4 → 24</div></div>
+      </div>
+      <div class="frow" style="grid-template-columns:76px 1fr">
+        <div class="lb">备注</div>
+        <div class="ctl"><input class="inp" value="采购入库 PO20261103002"></div>
+      </div>
+    </div>
+    <div class="f">
+      <button class="btn btn-ghost" onclick="document.getElementById('box').classList.remove('show')">取消</button>
+      <button class="btn btn-primary" onclick="document.getElementById('box').classList.remove('show')">确认入库</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

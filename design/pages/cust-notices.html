@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>服务公告 · 上门维修服务</title>
+<link rel="stylesheet" href="../assets/app.css">
+<style>
+.nlist{display:grid;gap:14px}
+.note{background:#fff;border-radius:10px;box-shadow:var(--sh-card);padding:20px}
+.note .h{display:flex;align-items:center;gap:10px}
+.note h3{font-size:16px;font-weight:600}
+.note .d{font-size:12px;color:var(--text-3)}
+.note p{font-size:13px;color:var(--text-2);line-height:24px;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="portal-top">
+  <div class="logo"><span class="lg">WX</span><b style="font-weight:600">上门维修服务</b></div>
+  <div class="nav">
+    <a href="cust-home.html">首页</a>
+    <a href="cust-repair.html">在线报修</a>
+    <a href="cust-orders.html">我的工单</a>
+    <a href="cust-reviews.html">我的评价</a>
+    <a class="on" href="cust-notices.html">服务公告</a>
+  </div>
+  <div class="me"><span class="av">沈</span>沈女士</div>
+</div>
+
+<div class="wrap">
+  <div class="phead">
+    <div><h1>服务公告</h1><p>共 3 条已发布公告</p></div>
+    <div class="sp"></div>
+    <div class="seg"><a class="on" href="#">全部</a><a href="#">服务通知</a>
+      <a href="#">使用指南</a><a href="#">价格说明</a></div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 330px;gap:16px;align-items:start">
+    <div class="nlist">
+      <div class="note">
+        <div class="h">
+          <span class="tag t-blue">服务通知</span>
+          <h3>关于冬季空调制热专项检修的通知</h3>
+          <span class="sp" style="flex:1"></span>
+          <span class="d">2026-11-01</span>
+        </div>
+        <p>入冬后空调制热故障集中出现，10 月以来制热类报修环比增长 62%。为保障冬季服务时效，
+          11 月 1 日起至 12 月 31 日开展制热专项检修：上门费按七折执行（¥21.00），
+          制热系统检测、滤网清洗、冷凝器吹扫打包为 ¥68.00。
+          专项检修同样适用 7 天内同故障返修免上门费的规则。</p>
+      </div>
+
+      <div class="note">
+        <div class="h">
+          <span class="tag t-gray">使用指南</span>
+          <h3>常见故障自检指南：空调不制冷先看这三处</h3>
+          <span class="sp" style="flex:1"></span>
+          <span class="d">2026-10-24</span>
+        </div>
+        <p>报修数据里约六成的「不制冷」可以通过自检排除。第一看滤网：拆下前面板，滤网积灰严重会明显减弱出风；
+          第二看室外机：周围是否堆放杂物、风扇是否被遮挡；第三看遥控器：模式是否误设为送风或除湿，温度是否高于室温。
+          三处都正常仍不制冷，再提交报修，师傅上门可直接带压缩机电容等常用备件。</p>
+      </div>
+
+      <div class="note">
+        <div class="h">
+          <span class="tag t-blue">服务通知</span>
+          <h3>国庆假期上门服务时间调整</h3>
+          <span class="sp" style="flex:1"></span>
+          <span class="d">2026-09-26</span>
+        </div>
+        <p>10 月 1 日至 10 月 3 日仅受理紧急工单（漏水、漏电、完全不制冷/不制热），
+          普通工单顺延至 10 月 4 日统一派单。假期期间上门费不涨价，紧急工单响应时间仍为 2 小时。</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="card">
+        <div class="card-h"><h2>公告分类</h2></div>
+        <div style="display:grid;gap:10px;font-size:13px">
+          <div class="row"><span class="tag t-blue">服务通知</span><span class="grow"></span>
+            <span class="dim num">2</span></div>
+          <div class="row"><span class="tag t-gray">使用指南</span><span class="grow"></span>
+            <span class="dim num">1</span></div>
+          <div class="row"><span class="tag t-yellow">价格说明</span><span class="grow"></span>
+            <span class="dim num">0</span></div>
+        </div>
+      </div>
+
+      <div class="card mt16">
+        <div class="card-h"><h2>需要帮助？</h2></div>
+        <div class="sm muted" style="line-height:24px">
+          公告没能解决您的问题，可以直接提交报修，或在我的工单里对进行中的工单留言给师傅。
+        </div>
+        <a class="btn btn-primary mt16" href="cust-repair.html" style="width:100%">去报修</a>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>首页 · 上门维修服务</title>
+<link rel="stylesheet" href="../assets/app.css">
+<style>
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.quick a{background:#fff;border-radius:10px;box-shadow:var(--sh-card);padding:18px;display:block}
+.quick a:hover{box-shadow:0 4px 14px rgba(30,42,54,.1);transform:translateY(-1px)}
+.quick .ic{width:26px;height:26px;color:var(--brand);margin-bottom:10px}
+.quick b{font-size:14px;font-weight:500;display:block}
+.quick span{font-size:12px;color:var(--text-3);display:block;margin-top:3px}
+</style>
+</head>
+<body>
+<div class="portal-top">
+  <div class="logo"><span class="lg">WX</span><b style="font-weight:600">上门维修服务</b></div>
+  <div class="nav">
+    <a class="on" href="cust-home.html">首页</a>
+    <a href="cust-repair.html">在线报修</a>
+    <a href="cust-orders.html">我的工单</a>
+    <a href="cust-reviews.html">我的评价</a>
+    <a href="cust-notices.html">服务公告</a>
+  </div>
+  <div class="me"><span class="av">沈</span>沈女士</div>
+</div>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>空调不制冷？师傅今天就能上门</h1>
+    <p>在线提交报修，调度 2 小时内响应；师傅上门先检测、后报价，客户确认后才施工。
+      7 天内同一故障再次报修免收上门费。</p>
+    <div class="acts">
+      <a class="btn btn-primary" href="cust-repair.html" style="height:38px">立即报修</a>
+      <a class="btn ghost" href="cust-orders.html" style="height:38px">查看我的工单</a>
+    </div>
+  </div>
+
+  <div class="quick">
+    <a href="cust-repair.html"><i class="ic ic-visit"></i><b>在线报修</b><span>填写故障与上门时间</span></a>
+    <a href="cust-orders.html"><i class="ic ic-order"></i><b>我的工单</b><span>查看进度、确认报价</span></a>
+    <a href="cust-reviews.html"><i class="ic ic-message"></i><b>服务评价</b><span>给师傅打分留言</span></a>
+    <a href="cust-notices.html"><i class="ic ic-notice"></i><b>服务公告</b><span>活动与使用指南</span></a>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 360px;gap:16px;margin-top:16px;align-items:start">
+    <div class="card">
+      <div class="card-h"><h2>进行中的工单</h2><div class="sp"></div>
+        <a class="btn-text" href="cust-orders.html">全部工单 →</a></div>
+
+      <div style="display:grid;gap:12px">
+        <div class="ocard">
+          <div class="l1"><span class="no">WX202611021640120578</span>
+            <span class="tag t-yellow">已报价</span>
+            <span class="sp"></span><span class="xs dim">11-02 16:40 提交</span></div>
+          <div class="ttl">空调漏水 · 柜机 3 匹</div>
+          <div class="meta"><span><i class="ic ic-technician"></i> 师傅 陈志强</span>
+            <span><i class="ic ic-visit"></i> 长宁区 天山路</span></div>
+          <div class="l4">
+            <span>报价 <b class="num" style="color:#E07B39">¥380.00</b> 待确认，确认后师傅才能开始施工</span>
+            <span class="sp"></span>
+            <a class="btn btn-ghost btn-sm" href="cust-orders.html">查看明细</a>
+            <a class="btn btn-primary btn-sm" href="cust-orders.html">确认报价</a>
+          </div>
+        </div>
+
+        <div class="ocard">
+          <div class="l1"><span class="no">WX202611030742118804</span>
+            <span class="tag t-orange">维修中</span>
+            <span class="sp"></span><span class="xs dim">11-03 07:42 提交</span></div>
+          <div class="ttl">冰箱不制冷 · 双门 320L</div>
+          <div class="meta"><span><i class="ic ic-technician"></i> 师傅 陈志强</span>
+            <span><i class="ic ic-visit"></i> 黄浦区 复兴中路</span></div>
+          <div class="l4"><span>师傅已于 09:10 上门，正在更换温控器</span>
+            <span class="sp"></span>
+            <a class="btn btn-ghost btn-sm" href="cust-orders.html">查看进度</a></div>
+        </div>
+      </div>
+
+      <div class="card-h mt20"><h2 style="font-size:15px">历史记录</h2></div>
+      <table class="tb">
+        <thead><tr><th>工单号</th><th>故障</th><th>完成时间</th><th class="r">金额</th><th>评价</th></tr></thead>
+        <tbody>
+          <tr><td class="mono sm" style="color:#27507C">WX202610280930221147</td>
+            <td class="sm">空调异响 · 挂机 1 匹</td><td class="sm muted mono">10-28 15:20</td>
+            <td class="r num">¥150.00</td><td><span class="tag t-green">已评价 5.0</span></td></tr>
+          <tr><td class="mono sm" style="color:#27507C">WX202610121022338820</td>
+            <td class="sm">冰箱结霜严重 · 双门 260L</td><td class="sm muted mono">10-12 17:05</td>
+            <td class="r num">¥260.00</td><td><a class="btn-text" href="cust-reviews.html">去评价</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <div class="card">
+        <div class="card-h"><h2>服务公告</h2><div class="sp"></div>
+          <a class="btn-text" href="cust-notices.html">更多</a></div>
+        <div class="tl">
+          <div class="it first"><div class="tm">11-01</div>
+            <div class="tx"><b style="font-weight:500">冬季空调制热专项检修</b>
+              <div class="xs dim">11 月起上门费按七折执行</div></div></div>
+          <div class="it"><div class="tm">10-24</div>
+            <div class="tx"><b style="font-weight:500">空调不制冷先看这三处</b>
+              <div class="xs dim">滤网、室外机散热、遥控器模式</div></div></div>
+          <div class="it"><div class="tm">09-26</div>
+            <div class="tx"><b style="font-weight:500">国庆假期服务时间调整</b>
+              <div class="xs dim">10-01 至 10-03 仅接紧急工单</div></div></div>
+        </div>
+      </div>
+
+      <div class="card mt16">
+        <div class="card-h"><h2>服务承诺</h2></div>
+        <div style="display:grid;gap:14px;font-size:13px">
+          <div class="row"><i class="ic ic-visit" style="color:#2E7D5B"></i>
+            <span><b style="font-weight:500">2 小时响应</b><br><span class="dim xs">紧急工单超时自动改派</span></span></div>
+          <div class="row"><i class="ic ic-quote" style="color:#2E7D5B"></i>
+            <span><b style="font-weight:500">先报价后施工</b><br><span class="dim xs">未经确认不施工、不领料</span></span></div>
+          <div class="row"><i class="ic ic-revisit" style="color:#2E7D5B"></i>
+            <span><b style="font-weight:500">7 天返修免上门费</b><br><span class="dim xs">同客户同故障自动识别</span></span></div>
+          <div class="row"><i class="ic ic-pay" style="color:#2E7D5B"></i>
+            <span><b style="font-weight:500">完工后线上支付</b><br><span class="dim xs">按实际领用备件结算</span></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

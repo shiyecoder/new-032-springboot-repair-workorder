@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>返修回访 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="side side-disp">
+    <div class="logo"><span class="lg">WX</span>维修工单平台</div>
+    <div class="grp">调度</div>
+    <a class="mi" href="dispatcher-board.html"><i class="ic ic-dashboard"></i>调度看板</a>
+    <a class="mi" href="dispatcher-orders.html"><i class="ic ic-order"></i>工单派单</a>
+    <a class="mi" href="dispatcher-technicians.html"><i class="ic ic-technician"></i>师傅管理</a>
+    <a class="mi on" href="dispatcher-revisit.html"><i class="ic ic-revisit"></i>返修回访</a>
+    <a class="mi" href="dispatcher-reports.html"><i class="ic ic-report"></i>统计报表</a>
+    <div class="side-foot">
+      <div class="nm">郑维</div>
+      <div class="who">dispatcher01 · 调度员</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">调度 / <b>返修回访</b></div>
+      <div class="sp"></div>
+      <a class="tb-btn" href="admin-notices.html"><i class="ic ic-notice"></i></a>
+      <div class="me"><span class="av">郑</span>郑维</div>
+    </div>
+
+    <div class="page">
+      <div class="phead">
+        <div><h1>返修回访</h1><p>7 天内同一客户同一故障再次报修，自动识别为返修并免收上门费</p></div>
+        <div class="sp"></div>
+        <button class="btn btn-ghost">导出</button>
+      </div>
+
+      <div class="alert a-info" style="margin-bottom:16px">
+        <i class="ic ic-revisit"></i>
+        <span class="grow">规则：新工单与近 7 天内已完成工单「同客户 + 同故障类型」匹配成功，报价自动将上门费置为 ¥0.00。</span>
+      </div>
+
+      <div class="dash" style="margin-bottom:16px">
+        <div class="mcard s4">
+          <div class="lb"><i class="ic ic-revisit"></i>本月返修单</div>
+          <div class="vl">3</div>
+          <div class="ft">占已完成工单 3.4%</div>
+        </div>
+        <div class="mcard s4">
+          <div class="lb"><i class="ic ic-pay"></i>减免上门费</div>
+          <div class="vl">¥90.00</div>
+          <div class="ft">3 单 × ¥30.00</div>
+        </div>
+        <div class="mcard s4">
+          <div class="lb"><i class="ic ic-technician"></i>返修责任师傅</div>
+          <div class="vl">2 人</div>
+          <div class="ft">王海 2 单 · 赵鹏 1 单</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-h"><h2>返修工单</h2><span class="sub">按识别时间倒序</span>
+          <div class="sp"></div>
+          <select class="sel" style="min-width:130px"><option>全部状态</option><option>待安排</option>
+            <option>已安排</option></select>
+        </div>
+
+        <table class="tb">
+          <thead><tr><th>返修工单</th><th>原工单</th><th>客户 / 区域</th><th>故障</th>
+            <th>原完成时间</th><th class="r">间隔</th><th>上门费</th><th class="op">操作</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><a class="mono" style="color:#27507C" href="dispatcher-order-detail.html">WX202611030900117720</a></td>
+              <td class="mono sm muted">WX202610281530224401</td>
+              <td>孙先生<div class="xs dim">普陀区</div></td>
+              <td class="sm">热水器打不着火</td>
+              <td class="sm muted mono">10-29 17:20</td>
+              <td class="r num sm">4 天</td>
+              <td><span class="tag t-green">免收 ¥0.00</span></td>
+              <td class="op"><button class="btn btn-primary btn-sm">安排上门</button></td>
+            </tr>
+            <tr>
+              <td><a class="mono" style="color:#27507C" href="dispatcher-order-detail.html">WX202611021118405530</a></td>
+              <td class="mono sm muted">WX202610271044189933</td>
+              <td>陈女士<div class="xs dim">闵行区</div></td>
+              <td class="sm">洗衣机脱水异响</td>
+              <td class="sm muted mono">10-28 11:05</td>
+              <td class="r num sm">5 天</td>
+              <td><span class="tag t-green">免收 ¥0.00</span></td>
+              <td class="op"><button class="btn btn-ghost btn-sm">已安排</button></td>
+            </tr>
+            <tr>
+              <td><a class="mono" style="color:#27507C" href="dispatcher-order-detail.html">WX202610301442008816</a></td>
+              <td class="mono sm muted">WX202610251602117702</td>
+              <td>吴先生<div class="xs dim">杨浦区</div></td>
+              <td class="sm">冰箱结霜严重</td>
+              <td class="sm muted mono">10-26 15:40</td>
+              <td class="r num sm">6 天</td>
+              <td><span class="tag t-green">免收 ¥0.00</span></td>
+              <td class="op"><button class="btn btn-ghost btn-sm">已完成</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card mt16">
+        <div class="card-h"><h2>待回访工单</h2><span class="sub">已完成满 3 天，尚未回访</span></div>
+        <table class="tb">
+          <thead><tr><th>工单号</th><th>客户</th><th>师傅</th><th>完成时间</th><th class="r">金额</th><th class="op">操作</th></tr></thead>
+          <tbody>
+            <tr><td class="mono" style="color:#27507C">WX202610311620441155</td><td>吴先生 · 138****5528</td>
+              <td>赵鹏</td><td class="sm muted mono">10-31 18:30</td><td class="r num">¥260.00</td>
+              <td class="op"><a class="btn-text" href="#">记录回访</a></td></tr>
+            <tr><td class="mono" style="color:#27507C">WX202610310947225510</td><td>刘女士 · 138****9081</td>
+              <td>李国栋</td><td class="sm muted mono">10-31 12:10</td><td class="r num">¥150.00</td>
+              <td class="op"><a class="btn-text" href="#">记录回访</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

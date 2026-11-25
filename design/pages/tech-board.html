@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>我的工作台 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="side side-tech">
+    <div class="logo"><span class="lg">WX</span>维修工单平台</div>
+    <div class="grp">我的工作</div>
+    <a class="mi on" href="tech-board.html"><i class="ic ic-dashboard"></i>工作台</a>
+    <a class="mi" href="tech-tasks.html"><i class="ic ic-tool"></i>我的任务</a>
+    <a class="mi" href="tech-parts.html"><i class="ic ic-part"></i>备件查询</a>
+    <div class="side-foot">
+      <div class="nm">陈志强</div>
+      <div class="who">tech01 · 维修师傅 · 空调 / 冰箱</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">我的工作 / <b>工作台</b></div>
+      <div class="sp"></div>
+      <a class="tb-btn" href="admin-notices.html"><i class="ic ic-notice"></i></a>
+      <div class="me"><span class="av">陈</span>陈志强</div>
+    </div>
+
+    <div class="page">
+      <div class="phead">
+        <div><h1>工作台</h1><p>2026-11-03 · 今天有 3 张工单待处理</p></div>
+        <div class="sp"></div>
+        <a class="btn btn-ghost" href="tech-parts.html">查备件库存</a>
+        <a class="btn btn-primary" href="tech-tasks.html">查看任务</a>
+      </div>
+
+      <div class="dash">
+        <div class="mcard s3">
+          <div class="lb"><i class="ic ic-order"></i>今日任务</div>
+          <div class="vl">5</div>
+          <div class="ft">已完成 2 · 进行中 2 · 待上门 1</div>
+        </div>
+        <div class="mcard s3">
+          <div class="lb"><i class="ic ic-dispatch"></i>待接单</div>
+          <div class="vl vl-accent">1</div>
+          <div class="ft">紧急工单需 30 分钟内响应</div>
+        </div>
+        <div class="mcard s3">
+          <div class="lb"><i class="ic ic-quote"></i>待客户确认</div>
+          <div class="vl vl-warn">1</div>
+          <div class="ft">确认后即可施工</div>
+        </div>
+        <div class="mcard s3">
+          <div class="lb"><i class="ic ic-pay"></i>本月完成</div>
+          <div class="vl">58</div>
+          <div class="ft">成交额 ¥11,860 · 评分 4.9</div>
+        </div>
+
+        <div class="card s7">
+          <div class="card-h"><h2>今日工单</h2><span class="sub">按上门时间排序</span>
+            <div class="sp"></div><a class="btn-text" href="tech-tasks.html">全部 →</a></div>
+
+          <div style="display:grid;gap:12px">
+            <div class="ocard urgent">
+              <div class="l1"><span class="no">WX202611031021453301</span>
+                <span class="tag t-blue">已派单</span><span class="tag t-orange">加急</span>
+                <span class="sp"></span><span class="xs dim">期望 10-29 上午</span></div>
+              <div class="ttl">空调不制冷 · 挂机 1.5 匹</div>
+              <div class="meta"><span><i class="ic ic-visit"></i> 浦东新区 花木路 1128 弄</span>
+                <span>沈女士 · 138****6021</span></div>
+              <div class="l4"><span style="color:#B8433A">15 分钟内需确认接单</span>
+                <span class="sp"></span>
+                <a class="btn btn-ghost btn-sm" href="tech-tasks.html">详情</a>
+                <a class="btn btn-primary btn-sm" href="tech-tasks.html">接单</a></div>
+            </div>
+
+            <div class="ocard">
+              <div class="l1"><span class="no">WX202611021640120578</span>
+                <span class="tag t-yellow">已报价</span>
+                <span class="sp"></span><span class="xs dim">报价 ¥380.00</span></div>
+              <div class="ttl">空调漏水 · 柜机 3 匹</div>
+              <div class="meta"><span><i class="ic ic-visit"></i> 长宁区 天山路</span>
+                <span>赵女士 · 138****8812</span></div>
+              <div class="l4"><span>已上门，报价待客户确认，确认后才能领料施工</span>
+                <span class="sp"></span>
+                <a class="btn btn-ghost btn-sm" href="tech-tasks.html">详情</a>
+                <a class="btn btn-primary btn-sm" href="tech-tasks.html">催确认</a></div>
+            </div>
+
+            <div class="ocard">
+              <div class="l1"><span class="no">WX202611030742118804</span>
+                <span class="tag t-orange">维修中</span>
+                <span class="sp"></span><span class="xs dim">09:10 签到</span></div>
+              <div class="ttl">冰箱不制冷 · 双门 320L</div>
+              <div class="meta"><span><i class="ic ic-visit"></i> 黄浦区 复兴中路</span>
+                <span>吴先生 · 138****5528</span></div>
+              <div class="l4"><span>已领用 2 项备件（¥86.00），待完工提交</span>
+                <span class="sp"></span>
+                <a class="btn btn-ghost btn-sm" href="tech-tasks.html">详情</a>
+                <a class="btn btn-primary btn-sm" href="tech-tasks.html">完工</a></div>
+            </div>
+
+            <div class="ocard">
+              <div class="l1"><span class="no">WX202611021108224417</span>
+                <span class="tag t-green">已完成</span>
+                <span class="sp"></span><span class="xs dim">10:38 完成</span></div>
+              <div class="ttl">空调异响 · 挂机 1 匹</div>
+              <div class="meta"><span><i class="ic ic-visit"></i> 浦东新区 张江</span>
+                <span>刘女士 · 138****9081</span></div>
+              <div class="l4"><span>已支付 ¥150.00 · 客户评分 5.0</span>
+                <span class="sp"></span>
+                <a class="btn btn-ghost btn-sm" href="tech-tasks.html">详情</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card s5">
+          <div class="card-h"><h2>服务公告</h2><div class="sp"></div>
+            <a class="btn-text" href="admin-notices.html">全部 →</a></div>
+          <div class="tl">
+            <div class="it first"><div class="tm">11-01</div>
+              <div class="tx"><b style="font-weight:500">冬季空调制热专项检修</b>
+                <div class="xs dim">11 月起上门费按七折执行，报价需注明「冬季活动」</div></div></div>
+            <div class="it"><div class="tm">10-24</div>
+              <div class="tx"><b style="font-weight:500">常见故障自检指南更新</b>
+                <div class="xs dim">新增热水器点火失败排查流程</div></div></div>
+            <div class="it"><div class="tm">10-20</div>
+              <div class="tx"><b style="font-weight:500">备件领用新规</b>
+                <div class="xs dim">领料前必须确认报价已被客户确认，否则系统拒绝出库</div></div></div>
+          </div>
+
+          <div class="card-h mt20"><h2 style="font-size:15px">我的技能</h2></div>
+          <div class="row" style="gap:8px;flex-wrap:wrap">
+            <span class="tag t-blue" style="padding:3px 10px">空调</span>
+            <span class="tag t-blue" style="padding:3px 10px">冰箱</span>
+          </div>
+          <div class="xs dim mt8">技能决定能被指派哪些工单，如需增加请联系调度员。</div>
+
+          <div class="card-h mt20"><h2 style="font-size:15px">服务区域</h2></div>
+          <div class="row" style="gap:8px;flex-wrap:wrap">
+            <span class="tag t-gray" style="padding:3px 10px">浦东新区</span>
+            <span class="tag t-gray" style="padding:3px 10px">黄浦区</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

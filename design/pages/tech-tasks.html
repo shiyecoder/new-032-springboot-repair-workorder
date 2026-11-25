@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>我的任务 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+<style>
+.split{display:grid;grid-template-columns:400px 1fr;gap:16px;align-items:start}
+.tlist{background:#fff;border-radius:10px;box-shadow:var(--sh-card);overflow:hidden}
+.tlist .hd{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;gap:6px;flex-wrap:wrap}
+.tlist .hd a{font-size:12px;padding:3px 10px;border-radius:20px;color:var(--text-2);background:var(--bg)}
+.tlist .hd a.on{background:var(--brand);color:#fff}
+.titem{padding:13px 16px;border-bottom:1px solid var(--line);cursor:pointer}
+.titem:hover{background:#F8FAFC}
+.titem.on{background:var(--brand-light);box-shadow:inset 3px 0 0 var(--brand)}
+.titem .r1{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text-3)}
+.titem .r1 .no{color:var(--brand);font-variant-numeric:tabular-nums}
+.titem .r2{font-size:14px;font-weight:500;margin-top:4px}
+.titem .r3{font-size:12px;color:var(--text-2);margin-top:3px}
+.part-line{display:grid;grid-template-columns:1fr 90px 80px 32px;gap:10px;align-items:center}
+.chk{width:15px;height:15px;border:1.5px solid var(--line);border-radius:3px;display:grid;place-items:center;
+  font-size:10px;color:#fff;background:#fff;flex:0 0 15px}
+.chk.on{background:var(--brand);border-color:var(--brand)}
+.chk.on::after{content:"✓"}
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside class="side side-tech">
+    <div class="logo"><span class="lg">WX</span>维修工单平台</div>
+    <div class="grp">我的工作</div>
+    <a class="mi" href="tech-board.html"><i class="ic ic-dashboard"></i>工作台</a>
+    <a class="mi on" href="tech-tasks.html"><i class="ic ic-tool"></i>我的任务</a>
+    <a class="mi" href="tech-parts.html"><i class="ic ic-part"></i>备件查询</a>
+    <div class="side-foot">
+      <div class="nm">陈志强</div>
+      <div class="who">tech01 · 维修师傅 · 空调 / 冰箱</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">我的工作 / <b>我的任务</b></div>
+      <div class="sp"></div>
+      <a class="tb-btn" href="admin-notices.html"><i class="ic ic-notice"></i></a>
+      <div class="me"><span class="av">陈</span>陈志强</div>
+    </div>
+
+    <div class="page">
+      <div class="phead">
+        <div><h1>我的任务</h1><p>共 5 张工单 · 待接单 1 · 已上门 1 · 维修中 1 · 已完成 2</p></div>
+        <div class="sp"></div>
+        <a class="btn btn-ghost" href="tech-parts.html">备件库存</a>
+      </div>
+
+      <div class="split">
+        <div class="tlist">
+          <div class="hd">
+            <a class="on" href="#">待接单 1</a><a href="#">已上门 1</a><a href="#">待确认 1</a>
+            <a href="#">维修中 1</a><a href="#">已完成 2</a>
+          </div>
+
+          <div class="titem on">
+            <div class="r1"><span class="no">WX202611031021453301</span>
+              <span class="tag t-orange" style="font-size:11px">加急</span>
+              <span class="sp" style="flex:1"></span>10:21</div>
+            <div class="r2">空调不制冷 · 挂机 1.5 匹</div>
+            <div class="r3">浦东新区 花木路 · 沈女士</div>
+          </div>
+          <div class="titem">
+            <div class="r1"><span class="no">WX202611021640120578</span><span class="sp" style="flex:1"></span>昨天</div>
+            <div class="r2">空调漏水 · 柜机 3 匹</div>
+            <div class="r3">长宁区 天山路 · 赵女士</div>
+          </div>
+          <div class="titem">
+            <div class="r1"><span class="no">WX202611030742118804</span><span class="sp" style="flex:1"></span>今天</div>
+            <div class="r2">冰箱不制冷 · 双门 320L</div>
+            <div class="r3">黄浦区 复兴中路 · 吴先生</div>
+          </div>
+          <div class="titem">
+            <div class="r1"><span class="no">WX202611021108224417</span><span class="sp" style="flex:1"></span>今天</div>
+            <div class="r2">空调异响 · 挂机 1 匹</div>
+            <div class="r3">浦东新区 张江 · 刘女士</div>
+          </div>
+          <div class="titem">
+            <div class="r1"><span class="no">WX202611010933118820</span><span class="sp" style="flex:1"></span>11-01</div>
+            <div class="r2">冰箱结霜严重 · 双门 260L</div>
+            <div class="r3">浦东新区 金桥 · 周先生</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-h">
+            <div>
+              <h2>WX202611031021453301</h2>
+              <div class="sm dim mt8">空调不制冷 · 挂机 1.5 匹 · 期望 10-29 上午</div>
+            </div>
+            <div class="sp"></div>
+            <span class="tag t-orange">加急</span>
+            <span class="tag t-blue">已派单</span>
+          </div>
+
+          <div class="steps" style="margin:8px 0 22px">
+            <div class="step cur"><div class="cir">1</div>已派单</div>
+            <div class="step"><div class="cir">2</div>已上门</div>
+            <div class="step"><div class="cir">3</div>已报价</div>
+            <div class="step"><div class="cir">4</div>维修中</div>
+            <div class="step"><div class="cir">5</div>已完成</div>
+          </div>
+
+          <div class="alert a-warn" style="margin-bottom:18px">
+            <i class="ic ic-visit"></i>
+            <span class="grow">紧急工单请在 30 分钟内确认接单，超时将自动改派他人。</span>
+            <button class="btn btn-primary btn-sm">确认接单</button>
+          </div>
+
+          <div class="dl">
+            <div class="it"><span class="k">联系人</span><span class="v">沈女士</span></div>
+            <div class="it"><span class="k">手机号</span><span class="v mono">138****6021</span></div>
+            <div class="it full"><span class="k">地址</span><span class="v">上海市浦东新区花木路 1128 弄 6 号 1802 室</span></div>
+            <div class="it full"><span class="k">故障描述</span>
+              <span class="v">开机后出风但不制冷，室外机风扇转但压缩机声音闷，昨晚开始出现，遥控器显示 16 度也无效果。</span></div>
+            <div class="it"><span class="k">返修标记</span><span class="v dim">否 · 近 7 天无同类故障</span></div>
+            <div class="it"><span class="k">上门费</span><span class="v">¥30.00（标准）</span></div>
+          </div>
+
+          <div style="border-top:1px solid var(--line);margin:20px 0"></div>
+
+          <div class="card-h" style="margin-bottom:12px">
+            <h2 style="font-size:15px">报价单</h2>
+            <span class="sub">上门检查后填写，客户确认后才能施工与领料</span>
+          </div>
+
+          <div class="quote">
+            <div class="qi"><span class="n">上门费</span><span class="q">1</span><span class="m">¥30.00</span></div>
+            <div class="qi"><span class="n">空调加氟（R32）</span><span class="q">1</span><span class="m">¥180.00</span></div>
+            <div class="qi"><span class="n">压缩机启动电容 CD-35uF</span><span class="q">1</span><span class="m">¥120.00</span></div>
+            <div class="qi"><span class="n">高空作业费（6 层以上）</span><span class="q">1</span><span class="m">¥50.00</span></div>
+            <div class="tot"><span class="n">合计（备件费按实际领用结算）</span><span class="m">¥380.00</span></div>
+          </div>
+
+          <div class="row mt12" style="gap:10px;justify-content:flex-end">
+            <button class="btn btn-ghost btn-sm">添加价目项</button>
+            <button class="btn btn-primary btn-sm">提交报价</button>
+          </div>
+
+          <div style="border-top:1px solid var(--line);margin:20px 0"></div>
+
+          <div class="card-h" style="margin-bottom:12px">
+            <h2 style="font-size:15px">领用备件</h2>
+            <span class="sub">报价被客户确认后才可领料</span>
+          </div>
+
+          <div class="alert a-err" style="margin-bottom:14px">
+            <i class="ic ic-part"></i>
+            <span class="grow">当前报价状态为「待客户确认」，领料按钮已禁用。请等待客户确认后操作。</span>
+            <button class="btn btn-ghost btn-sm" disabled>领 料</button>
+          </div>
+
+          <div class="part-line sm" style="color:var(--text-2);padding-bottom:6px">
+            <span>备件</span><span>库存</span><span>领用数量</span><span></span>
+          </div>
+          <div class="part-line" style="padding:8px 0;border-top:1px solid var(--line)">
+            <span class="row"><span class="chk on"></span>压缩机启动电容 CD-35uF</span>
+            <span class="sm num muted">18</span>
+            <input class="inp" value="1" style="height:30px;min-width:0">
+            <span class="sm dim">—</span>
+          </div>
+          <div class="part-line" style="padding:8px 0;border-top:1px solid var(--line)">
+            <span class="row"><span class="chk"></span>空调冷媒 R32（1kg）</span>
+            <span class="sm num muted">12</span>
+            <input class="inp" value="" placeholder="0" style="height:30px;min-width:0">
+            <span class="sm dim">—</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

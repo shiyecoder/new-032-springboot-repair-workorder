@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>备件查询 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="side side-tech">
+    <div class="logo"><span class="lg">WX</span>维修工单平台</div>
+    <div class="grp">我的工作</div>
+    <a class="mi" href="tech-board.html"><i class="ic ic-dashboard"></i>工作台</a>
+    <a class="mi" href="tech-tasks.html"><i class="ic ic-tool"></i>我的任务</a>
+    <a class="mi on" href="tech-parts.html"><i class="ic ic-part"></i>备件查询</a>
+    <div class="side-foot">
+      <div class="nm">陈志强</div>
+      <div class="who">tech01 · 维修师傅 · 空调 / 冰箱</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">我的工作 / <b>备件查询</b></div>
+      <div class="sp"></div>
+      <a class="tb-btn" href="admin-notices.html"><i class="ic ic-notice"></i></a>
+      <div class="me"><span class="av">陈</span>陈志强</div>
+    </div>
+
+    <div class="page">
+      <div class="phead">
+        <div><h1>备件查询</h1><p>只读查看仓库库存，实际领用请在工单内操作</p></div>
+      </div>
+
+      <div class="card">
+        <div class="filters">
+          <input class="inp" placeholder="备件名称 / 型号" style="min-width:200px">
+          <select class="sel"><option>全部类别</option><option>压缩机件</option><option>电气件</option>
+            <option>水路件</option><option>耗材</option></select>
+          <select class="sel"><option>全部库存状态</option><option>充足</option><option>低于预警</option></select>
+          <button class="btn btn-ghost">查询</button>
+        </div>
+
+        <table class="tb">
+          <thead><tr><th>备件名称</th><th>型号</th><th>类别</th><th>适用设备</th>
+            <th class="r">单价</th><th class="r">库存</th><th class="r">预警线</th><th>状态</th></tr></thead>
+          <tbody>
+            <tr><td>压缩机启动电容</td><td class="mono sm muted">CD-35uF</td><td class="sm">电气件</td>
+              <td class="sm muted">空调</td><td class="r num">¥120.00</td><td class="r num">18</td>
+              <td class="r num">10</td><td><span class="tag t-green">充足</span></td></tr>
+            <tr><td>空调冷媒 R32</td><td class="mono sm muted">R32-1KG</td><td class="sm">耗材</td>
+              <td class="sm muted">空调</td><td class="r num">¥65.00</td><td class="r num">12</td>
+              <td class="r num">8</td><td><span class="tag t-green">充足</span></td></tr>
+            <tr><td>镁棒</td><td class="mono sm muted">MG-220</td><td class="sm">水路件</td>
+              <td class="sm muted">热水器</td><td class="r num">¥45.00</td><td class="r num">4</td>
+              <td class="r num">6</td><td><span class="tag t-red">低于预警</span></td></tr>
+            <tr><td>漏电保护器</td><td class="mono sm muted">LC-16A</td><td class="sm">电气件</td>
+              <td class="sm muted">热水器</td><td class="r num">¥58.00</td><td class="r num">3</td>
+              <td class="r num">8</td><td><span class="tag t-red">低于预警</span></td></tr>
+            <tr><td>冰箱温控器</td><td class="mono sm muted">WK-320</td><td class="sm">电气件</td>
+              <td class="sm muted">冰箱</td><td class="r num">¥88.00</td><td class="r num">24</td>
+              <td class="r num">10</td><td><span class="tag t-green">充足</span></td></tr>
+            <tr><td>排水泵</td><td class="mono sm muted">DP-10</td><td class="sm">水路件</td>
+              <td class="sm muted">洗衣机</td><td class="r num">¥132.00</td><td class="r num">9</td>
+              <td class="r num">6</td><td><span class="tag t-green">充足</span></td></tr>
+            <tr><td>门封条（滚筒）</td><td class="mono sm muted">GS-10KG</td><td class="sm">耗材</td>
+              <td class="sm muted">洗衣机</td><td class="r num">¥76.00</td><td class="r num">15</td>
+              <td class="r num">8</td><td><span class="tag t-green">充足</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card mt16">
+        <div class="card-h"><h2>我的领用记录</h2><span class="sub">近 30 天</span>
+          <div class="sp"></div><span class="sm dim">合计 14 项 · ¥612.00</span></div>
+        <table class="tb">
+          <thead><tr><th>时间</th><th>工单号</th><th>备件</th><th class="r">数量</th>
+            <th class="r">金额</th><th>状态</th></tr></thead>
+          <tbody>
+            <tr><td class="sm muted mono">11-03 09:12</td>
+              <td class="mono sm" style="color:#27507C">WX202611021640120578</td>
+              <td>压缩机启动电容 CD-35uF</td><td class="r num">1</td><td class="r num">¥120.00</td>
+              <td><span class="tag t-green">已随单结算</span></td></tr>
+            <tr><td class="sm muted mono">11-03 09:12</td>
+              <td class="mono sm" style="color:#27507C">WX202611021640120578</td>
+              <td>空调冷媒 R32</td><td class="r num">1</td><td class="r num">¥65.00</td>
+              <td><span class="tag t-green">已随单结算</span></td></tr>
+            <tr><td class="sm muted mono">11-02 15:40</td>
+              <td class="mono sm" style="color:#27507C">WX202611021108224417</td>
+              <td>冰箱温控器 WK-320</td><td class="r num">1</td><td class="r num">¥88.00</td>
+              <td><span class="tag t-green">已随单结算</span></td></tr>
+            <tr><td class="sm muted mono">11-01 10:22</td>
+              <td class="mono sm" style="color:#27507C">WX202611010933118820</td>
+              <td>排水泵 DP-10</td><td class="r num">1</td><td class="r num">¥132.00</td>
+              <td><span class="tag t-green">已随单结算</span></td></tr>
+            <tr><td class="sm muted mono">10-31 16:05</td>
+              <td class="mono sm" style="color:#27507C">WX202610310930225517</td>
+              <td>镁棒 MG-220</td><td class="r num">2</td><td class="r num">¥90.00</td>
+              <td><span class="tag t-yellow">待结算</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

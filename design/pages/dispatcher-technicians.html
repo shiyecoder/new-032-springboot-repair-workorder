@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>师傅管理 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="side side-disp">
+    <div class="logo"><span class="lg">WX</span>维修工单平台</div>
+    <div class="grp">调度</div>
+    <a class="mi" href="dispatcher-board.html"><i class="ic ic-dashboard"></i>调度看板</a>
+    <a class="mi" href="dispatcher-orders.html"><i class="ic ic-order"></i>工单派单</a>
+    <a class="mi on" href="dispatcher-technicians.html"><i class="ic ic-technician"></i>师傅管理</a>
+    <a class="mi" href="dispatcher-revisit.html"><i class="ic ic-revisit"></i>返修回访</a>
+    <a class="mi" href="dispatcher-reports.html"><i class="ic ic-report"></i>统计报表</a>
+    <div class="side-foot">
+      <div class="nm">郑维</div>
+      <div class="who">dispatcher01 · 调度员</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">调度 / <b>师傅管理</b></div>
+      <div class="sp"></div>
+      <a class="tb-btn" href="admin-notices.html"><i class="ic ic-notice"></i></a>
+      <div class="me"><span class="av">郑</span>郑维</div>
+    </div>
+
+    <div class="page">
+      <div class="phead">
+        <div><h1>师傅管理</h1><p>共 8 位师傅 · 在岗 6 位 · 技能决定可被指派的工单类型</p></div>
+        <div class="sp"></div>
+        <button class="btn btn-primary">新增师傅</button>
+      </div>
+
+      <div class="card">
+        <div class="filters">
+          <input class="inp" placeholder="姓名 / 手机号" style="min-width:190px">
+          <select class="sel"><option>全部技能</option><option>空调</option><option>热水器</option>
+            <option>冰箱</option><option>洗衣机</option><option>小家电</option></select>
+          <select class="sel"><option>全部状态</option><option>在岗</option><option>休息</option></select>
+          <button class="btn btn-ghost">查询</button>
+          <button class="btn btn-ghost">重置</button>
+        </div>
+
+        <table class="tb">
+          <thead><tr><th>师傅</th><th>手机号</th><th>技能</th><th>服务区域</th>
+            <th class="r">在手单量</th><th class="r">累计完成</th><th class="r">评分</th>
+            <th>状态</th><th class="op">操作</th></tr></thead>
+          <tbody>
+            <tr><td><b style="font-weight:500">陈志强</b></td><td class="mono sm">13800136021</td>
+              <td><span class="tag t-blue">空调</span> <span class="tag t-blue">冰箱</span></td>
+              <td class="sm muted">浦东 / 黄浦</td><td class="r num">2</td><td class="r num">186</td>
+              <td class="r num">4.9</td><td><span class="tag t-green">在岗</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a>　<a class="btn-text" href="#">排班</a></td></tr>
+            <tr><td><b style="font-weight:500">王海</b></td><td class="mono sm">13800136025</td>
+              <td><span class="tag t-blue">热水器</span> <span class="tag t-blue">洗衣机</span></td>
+              <td class="sm muted">徐汇 / 长宁</td><td class="r num">3</td><td class="r num">142</td>
+              <td class="r num">4.8</td><td><span class="tag t-green">在岗</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a>　<a class="btn-text" href="#">排班</a></td></tr>
+            <tr><td><b style="font-weight:500">李国栋</b></td><td class="mono sm">13800136028</td>
+              <td><span class="tag t-blue">空调</span> <span class="tag t-blue">小家电</span></td>
+              <td class="sm muted">静安 / 普陀</td><td class="r num">1</td><td class="r num">98</td>
+              <td class="r num">4.7</td><td><span class="tag t-green">在岗</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a>　<a class="btn-text" href="#">排班</a></td></tr>
+            <tr><td><b style="font-weight:500">赵鹏</b></td><td class="mono sm">13800136029</td>
+              <td><span class="tag t-blue">冰箱</span> <span class="tag t-blue">洗衣机</span></td>
+              <td class="sm muted">闵行 / 徐汇</td><td class="r num">2</td><td class="r num">121</td>
+              <td class="r num">4.6</td><td><span class="tag t-green">在岗</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a>　<a class="btn-text" href="#">排班</a></td></tr>
+            <tr><td><b style="font-weight:500">周建</b></td><td class="mono sm">13800136030</td>
+              <td><span class="tag t-blue">热水器</span></td>
+              <td class="sm muted">杨浦 / 虹口</td><td class="r num">0</td><td class="r num">76</td>
+              <td class="r num">4.5</td><td><span class="tag t-green">在岗</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a>　<a class="btn-text" href="#">排班</a></td></tr>
+            <tr><td><b style="font-weight:500">孙磊</b></td><td class="mono sm">13800136031</td>
+              <td><span class="tag t-blue">空调</span></td>
+              <td class="sm muted">宝山 / 嘉定</td><td class="r num">0</td><td class="r num">64</td>
+              <td class="r num">4.4</td><td><span class="tag t-yellow">休息</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a>　<a class="btn-text" href="#">排班</a></td></tr>
+            <tr><td><b style="font-weight:500">吴涛</b></td><td class="mono sm">13800136032</td>
+              <td><span class="tag t-blue">冰箱</span></td>
+              <td class="sm muted">松江 / 青浦</td><td class="r num">0</td><td class="r num">52</td>
+              <td class="r num">4.3</td><td><span class="tag t-yellow">休息</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a>　<a class="btn-text" href="#">排班</a></td></tr>
+            <tr class="cancel"><td>郑凯</td><td class="mono sm">13800136026</td>
+              <td><span class="tag t-gray">洗衣机</span></td>
+              <td class="sm">奉贤</td><td class="r num">0</td><td class="r num">31</td>
+              <td class="r num">4.0</td><td><span class="tag t-red">停用</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a>　<a class="btn-text" href="#">启用</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>统计报表 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+<style>
+.bars{display:flex;align-items:flex-end;gap:18px;height:200px;padding:0 6px}
+.bars .g{flex:1;text-align:center}
+.bars .pair{display:flex;gap:5px;align-items:flex-end;height:180px;justify-content:center}
+.bars .bar{width:18px;border-radius:3px 3px 0 0;background:#27507C}
+.bars .bar.alt{background:#E07B39}
+.hbar{display:grid;gap:12px}
+.hbar .r{display:grid;grid-template-columns:64px 1fr 46px;align-items:center;gap:10px;font-size:13px}
+.hbar .t{height:9px;border-radius:5px;background:#E8EEF6;overflow:hidden}
+.hbar .t i{display:block;height:100%;background:#27507C;border-radius:5px}
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside class="side side-disp">
+    <div class="logo"><span class="lg">WX</span>维修工单平台</div>
+    <div class="grp">调度</div>
+    <a class="mi" href="dispatcher-board.html"><i class="ic ic-dashboard"></i>调度看板</a>
+    <a class="mi" href="dispatcher-orders.html"><i class="ic ic-order"></i>工单派单</a>
+    <a class="mi" href="dispatcher-technicians.html"><i class="ic ic-technician"></i>师傅管理</a>
+    <a class="mi" href="dispatcher-revisit.html"><i class="ic ic-revisit"></i>返修回访</a>
+    <a class="mi on" href="dispatcher-reports.html"><i class="ic ic-report"></i>统计报表</a>
+    <div class="side-foot">
+      <div class="nm">郑维</div>
+      <div class="who">dispatcher01 · 调度员</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">调度 / <b>统计报表</b></div>
+      <div class="sp"></div>
+      <a class="tb-btn" href="admin-notices.html"><i class="ic ic-notice"></i></a>
+      <div class="me"><span class="av">郑</span>郑维</div>
+    </div>
+
+    <div class="page">
+      <div class="phead">
+        <div><h1>统计报表</h1><p>统计区间 2026-10-01 至 2026-11-03</p></div>
+        <div class="sp"></div>
+        <select class="sel" style="min-width:130px"><option>近 30 天</option><option>本月</option>
+          <option>上月</option><option>自定义</option></select>
+        <button class="btn btn-ghost">导出 Excel</button>
+      </div>
+
+      <div class="dash">
+        <div class="mcard s3"><div class="lb">工单总量</div><div class="vl">312</div>
+          <div class="ft">日均 9.2 单 · 同比 <span class="up">+8.6%</span></div></div>
+        <div class="mcard s3"><div class="lb">完成率</div><div class="vl vl-green">86.2%</div>
+          <div class="ft">269 单完成 / 10 单取消</div></div>
+        <div class="mcard s3"><div class="lb">平均客单价</div><div class="vl">¥208</div>
+          <div class="ft">含上门费 ¥30</div></div>
+        <div class="mcard s3"><div class="lb">平均上门时长</div><div class="vl">42 <span style="font-size:15px">分钟</span></div>
+          <div class="ft">从签到到完工提交</div></div>
+
+        <div class="card s8">
+          <div class="card-h"><h2>工单量与成交量</h2>
+            <div class="sp"></div>
+            <div class="row xs dim"><span class="dot" style="background:#27507C"></span>新增工单
+              <span class="dot" style="background:#E07B39;margin-left:10px"></span>完成工单</div>
+          </div>
+          <div class="bars">
+            <div class="g"><div class="pair">
+              <div class="bar" style="height:96px"></div><div class="bar alt" style="height:84px"></div></div>
+              <div class="xs dim mt8">第 1 周</div></div>
+            <div class="g"><div class="pair">
+              <div class="bar" style="height:120px"></div><div class="bar alt" style="height:108px"></div></div>
+              <div class="xs dim mt8">第 2 周</div></div>
+            <div class="g"><div class="pair">
+              <div class="bar" style="height:104px"></div><div class="bar alt" style="height:126px"></div></div>
+              <div class="xs dim mt8">第 3 周</div></div>
+            <div class="g"><div class="pair">
+              <div class="bar" style="height:140px"></div><div class="bar alt" style="height:118px"></div></div>
+              <div class="xs dim mt8">第 4 周</div></div>
+            <div class="g"><div class="pair">
+              <div class="bar" style="height:76px"></div><div class="bar alt" style="height:88px"></div></div>
+              <div class="xs dim mt8">第 5 周</div></div>
+          </div>
+        </div>
+
+        <div class="card s4">
+          <div class="card-h"><h2>服务区域分布</h2></div>
+          <div class="hbar">
+            <div class="r"><span class="muted">浦东新区</span><div class="t"><i style="width:88%"></i></div><span class="sm num">68</span></div>
+            <div class="r"><span class="muted">徐汇区</span><div class="t"><i style="width:66%"></i></div><span class="sm num">51</span></div>
+            <div class="r"><span class="muted">闵行区</span><div class="t"><i style="width:54%"></i></div><span class="sm num">42</span></div>
+            <div class="r"><span class="muted">静安区</span><div class="t"><i style="width:44%"></i></div><span class="sm num">34</span></div>
+            <div class="r"><span class="muted">普陀区</span><div class="t"><i style="width:36%"></i></div><span class="sm num">28</span></div>
+            <div class="r"><span class="muted">其他</span><div class="t"><i style="width:30%"></i></div><span class="sm num">23</span></div>
+          </div>
+          <div class="alert a-info mt20 xs" style="padding:8px 12px">
+            <i class="ic ic-visit"></i><span class="grow">浦东新区单量最集中，建议增配 1 名空调师傅。</span>
+          </div>
+        </div>
+
+        <div class="card s12">
+          <div class="card-h"><h2>师傅绩效</h2><span class="sub">按完成量降序</span>
+            <div class="sp"></div><a class="btn-text" href="dispatcher-technicians.html">师傅管理 →</a></div>
+          <table class="tb">
+            <thead><tr><th>师傅</th><th>技能</th><th class="r">接单</th><th class="r">完成</th>
+              <th class="r">返修</th><th class="r">平均时长</th><th class="r">成交额</th><th class="r">评分</th></tr></thead>
+            <tbody>
+              <tr><td>陈志强</td><td class="sm muted">空调 / 冰箱</td><td class="r num">62</td><td class="r num">58</td>
+                <td class="r num">0</td><td class="r num">38 分钟</td><td class="r num">¥11,860</td><td class="r num">4.9</td></tr>
+              <tr><td>王海</td><td class="sm muted">热水器 / 洗衣机</td><td class="r num">55</td><td class="r num">51</td>
+                <td class="r num">2</td><td class="r num">45 分钟</td><td class="r num">¥10,420</td><td class="r num">4.8</td></tr>
+              <tr><td>李国栋</td><td class="sm muted">空调 / 小家电</td><td class="r num">44</td><td class="r num">41</td>
+                <td class="r num">0</td><td class="r num">40 分钟</td><td class="r num">¥8,310</td><td class="r num">4.7</td></tr>
+              <tr><td>赵鹏</td><td class="sm muted">冰箱 / 洗衣机</td><td class="r num">39</td><td class="r num">35</td>
+                <td class="r num">1</td><td class="r num">47 分钟</td><td class="r num">¥7,050</td><td class="r num">4.6</td></tr>
+              <tr><td>周建</td><td class="sm muted">热水器</td><td class="r num">28</td><td class="r num">26</td>
+                <td class="r num">0</td><td class="r num">43 分钟</td><td class="r num">¥5,280</td><td class="r num">4.5</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

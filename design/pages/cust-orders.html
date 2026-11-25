@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>我的工单 · 上门维修服务</title>
+<link rel="stylesheet" href="../assets/app.css">
+<style>
+.olist{display:grid;gap:14px}
+.ocard .qbox{background:var(--bg);border-radius:8px;padding:14px;margin-top:12px}
+.ocard .qrow{display:flex;font-size:13px;padding:4px 0;color:var(--text-2)}
+.ocard .qrow .n{flex:1}
+.ocard .qrow .m{font-variant-numeric:tabular-nums;color:var(--text-1)}
+.ocard .qsum{display:flex;align-items:center;padding-top:10px;margin-top:8px;border-top:1px solid var(--line)}
+.ocard .qsum .n{flex:1;font-size:13px;font-weight:500}
+.ocard .qsum .m{font-size:18px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<div class="portal-top">
+  <div class="logo"><span class="lg">WX</span><b style="font-weight:600">上门维修服务</b></div>
+  <div class="nav">
+    <a href="cust-home.html">首页</a>
+    <a href="cust-repair.html">在线报修</a>
+    <a class="on" href="cust-orders.html">我的工单</a>
+    <a href="cust-reviews.html">我的评价</a>
+    <a href="cust-notices.html">服务公告</a>
+  </div>
+  <div class="me"><span class="av">沈</span>沈女士</div>
+</div>
+
+<div class="wrap">
+  <div class="phead">
+    <div><h1>我的工单</h1><p>共 6 张工单 · 进行中 2 · 已完成 4</p></div>
+    <div class="sp"></div>
+    <a class="btn btn-primary" href="cust-repair.html">新建报修</a>
+  </div>
+
+  <div class="filters" style="margin-bottom:18px">
+    <div class="seg"><a class="on" href="#">全部 6</a><a href="#">进行中 2</a>
+      <a href="#">待确认报价 1</a><a href="#">已完成 4</a></div>
+  </div>
+
+  <div class="olist">
+    <div class="ocard">
+      <div class="l1"><span class="no">WX202611021640120578</span>
+        <span class="tag t-yellow">已报价 · 待确认</span>
+        <span class="sp"></span><span class="xs dim">11-02 16:40 提交</span></div>
+      <div class="ttl">空调漏水 · 柜机 3 匹</div>
+      <div class="meta"><span><i class="ic ic-technician"></i> 师傅 陈志强 138****6021</span>
+        <span><i class="ic ic-visit"></i> 长宁区 天山路</span>
+        <span><i class="ic ic-tool"></i> 已完成上门检测</span></div>
+
+      <div class="qbox">
+        <div class="qrow"><span class="n">上门费</span><span class="m">¥30.00</span></div>
+        <div class="qrow"><span class="n">排水管更换（含材料）</span><span class="m">¥120.00</span></div>
+        <div class="qrow"><span class="n">冷凝水盘清洗</span><span class="m">¥80.00</span></div>
+        <div class="qrow"><span class="n">备件预估（按实际领用结算）</span><span class="m">¥150.00</span></div>
+        <div class="qsum"><span class="n">合计报价</span><span class="m">¥380.00</span></div>
+      </div>
+
+      <div class="l4">
+        <span>确认后师傅才能开始施工与领用备件，报价明细可在确认前与师傅沟通调整</span>
+        <span class="sp"></span>
+        <button class="btn btn-ghost btn-sm">拒绝并说明</button>
+        <button class="btn btn-primary btn-sm">确认报价</button>
+      </div>
+    </div>
+
+    <div class="ocard">
+      <div class="l1"><span class="no">WX202611030742118804</span>
+        <span class="tag t-orange">维修中</span>
+        <span class="sp"></span><span class="xs dim">11-03 07:42 提交</span></div>
+      <div class="ttl">冰箱不制冷 · 双门 320L</div>
+      <div class="meta"><span><i class="ic ic-technician"></i> 师傅 陈志强</span>
+        <span><i class="ic ic-visit"></i> 黄浦区 复兴中路</span>
+        <span>09:10 已上门</span></div>
+      <div class="l4"><span>师傅正在更换温控器，预计 40 分钟内完成</span>
+        <span class="sp"></span>
+        <button class="btn btn-ghost btn-sm">查看进度</button></div>
+    </div>
+
+    <div class="ocard">
+      <div class="l1"><span class="no">WX202610280930221147</span>
+        <span class="tag t-green">已完成</span>
+        <span class="sp"></span><span class="xs dim">10-28 15:20 完成</span></div>
+      <div class="ttl">空调异响 · 挂机 1 匹</div>
+      <div class="meta"><span><i class="ic ic-technician"></i> 师傅 李国栋</span>
+        <span><i class="ic ic-visit"></i> 浦东新区 张江</span>
+        <span><i class="ic ic-pay"></i> 已支付 ¥150.00</span></div>
+      <div class="l4"><span>您的评价：<span style="color:#C08A2E">★★★★★</span> 5.0 · 「上门很准时，问题一次解决」</span>
+        <span class="sp"></span>
+        <a class="btn btn-ghost btn-sm" href="cust-reviews.html">查看评价</a></div>
+    </div>
+
+    <div class="ocard">
+      <div class="l1"><span class="no">WX202610121022338820</span>
+        <span class="tag t-green">已完成</span>
+        <span class="sp"></span><span class="xs dim">10-12 17:05 完成</span></div>
+      <div class="ttl">冰箱结霜严重 · 双门 260L</div>
+      <div class="meta"><span><i class="ic ic-technician"></i> 师傅 赵鹏</span>
+        <span><i class="ic ic-visit"></i> 浦东新区 张江</span>
+        <span><i class="ic ic-pay"></i> 已支付 ¥260.00</span></div>
+      <div class="l4"><span>服务已完成，尚未评价</span>
+        <span class="sp"></span>
+        <a class="btn btn-primary btn-sm" href="cust-reviews.html">去评价</a></div>
+    </div>
+
+    <div class="ocard">
+      <div class="l1"><span class="no">WX202609281433112205</span>
+        <span class="tag t-green">已完成</span>
+        <span class="sp"></span><span class="xs dim">09-28 16:40 完成</span></div>
+      <div class="ttl">热水器不出热水 · 燃气 16L</div>
+      <div class="meta"><span><i class="ic ic-technician"></i> 师傅 王海</span>
+        <span><i class="ic ic-visit"></i> 浦东新区 张江</span>
+        <span><i class="ic ic-pay"></i> 已支付 ¥215.00</span></div>
+      <div class="l4"><span>您的评价：<span style="color:#C08A2E">★★★★☆</span> 4.0</span>
+        <span class="sp"></span>
+        <a class="btn btn-ghost btn-sm" href="cust-reviews.html">查看评价</a></div>
+    </div>
+  </div>
+
+  <div class="pager" style="margin-top:20px"><span>共 6 条</span>
+    <div class="pg"><a class="on" href="#">1</a></div></div>
+</div>
+</body>
+</html>

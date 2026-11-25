@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>操作日志 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="side side-admin">
+    <div class="logo"><span class="lg">WX</span>维修工单平台</div>
+    <div class="grp">概览</div>
+    <a class="mi" href="admin-dashboard.html"><i class="ic ic-dashboard"></i>管理看板</a>
+    <div class="grp">基础数据</div>
+    <a class="mi" href="admin-users.html"><i class="ic ic-user"></i>用户管理</a>
+    <a class="mi" href="admin-roles.html"><i class="ic ic-role"></i>角色权限</a>
+    <a class="mi" href="admin-notices.html"><i class="ic ic-notice"></i>服务公告</a>
+    <a class="mi on" href="admin-logs.html"><i class="ic ic-log"></i>操作日志</a>
+    <div class="side-foot">
+      <div class="nm">系统管理员</div>
+      <div class="who">admin · 平台管理员</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">基础数据 / <b>操作日志</b></div>
+      <div class="sp"></div>
+      <a class="tb-btn" href="admin-notices.html"><i class="ic ic-message"></i></a>
+      <div class="me"><span class="av">管</span>admin</div>
+    </div>
+
+    <div class="page">
+      <div class="phead">
+        <div><h1>操作日志</h1><p>记录登录、派单、报价、领料、支付等关键动作，保留 90 天</p></div>
+        <div class="sp"></div>
+        <button class="btn btn-ghost">导出</button>
+      </div>
+
+      <div class="card">
+        <div class="filters">
+          <input class="inp" placeholder="操作人 / 操作内容" style="min-width:200px">
+          <select class="sel"><option>全部模块</option><option>工单</option><option>报价</option>
+            <option>备件</option><option>用户</option><option>登录</option></select>
+          <input class="inp" type="date" value="2026-11-03" style="min-width:150px">
+          <button class="btn btn-ghost">查询</button>
+          <button class="btn btn-ghost">重置</button>
+        </div>
+
+        <table class="tb">
+          <thead><tr><th style="width:150px">时间</th><th>操作人</th><th>角色</th><th>模块</th>
+            <th>操作内容</th><th>IP</th></tr></thead>
+          <tbody>
+            <tr><td class="mono sm">2026-11-03 10:42:18</td><td>郑维</td><td class="sm muted">调度员</td>
+              <td><span class="tag t-blue">工单</span></td>
+              <td class="sm">将工单 WX202611031015223107 派给师傅陈志强</td><td class="mono sm muted">192.168.1.24</td></tr>
+            <tr><td class="mono sm">2026-11-03 10:38:02</td><td>陈志强</td><td class="sm muted">维修师傅</td>
+              <td><span class="tag t-orange">报价</span></td>
+              <td class="sm">提交工单 WX202611030918401526 报价 ¥380.00</td><td class="mono sm muted">192.168.1.31</td></tr>
+            <tr><td class="mono sm">2026-11-03 10:21:45</td><td>沈女士</td><td class="sm muted">客户</td>
+              <td><span class="tag t-green">工单</span></td>
+              <td class="sm">创建报修工单 WX202611031021453301（空调不制冷）</td><td class="mono sm muted">10.20.6.88</td></tr>
+            <tr><td class="mono sm">2026-11-03 09:56:30</td><td>何美玲</td><td class="sm muted">仓库</td>
+              <td><span class="tag t-yellow">备件</span></td>
+              <td class="sm">备件「空调电容 CD-35uF」入库 30 件，库存 18 → 48</td><td class="mono sm muted">192.168.1.41</td></tr>
+            <tr><td class="mono sm">2026-11-03 09:12:11</td><td>陈志强</td><td class="sm muted">维修师傅</td>
+              <td><span class="tag t-yellow">备件</span></td>
+              <td class="sm">工单 WX202611021640120578 领用备件 2 项，合计 ¥86.00</td><td class="mono sm muted">192.168.1.31</td></tr>
+            <tr><td class="mono sm">2026-11-03 08:40:07</td><td>admin</td><td class="sm muted">平台管理员</td>
+              <td><span class="tag t-gray">用户</span></td>
+              <td class="sm">停用账号 tech07（郑凯）</td><td class="mono sm muted">192.168.1.10</td></tr>
+            <tr><td class="mono sm">2026-11-03 08:31:52</td><td>郑维</td><td class="sm muted">调度员</td>
+              <td><span class="tag t-gray">登录</span></td>
+              <td class="sm">登录成功</td><td class="mono sm muted">192.168.1.24</td></tr>
+          </tbody>
+        </table>
+
+        <div class="pager"><span>共 1,284 条</span>
+          <div class="pg"><a href="#">‹</a><a class="on" href="#">1</a><a href="#">2</a><a href="#">3</a>
+            <a href="#">…</a><a href="#">129</a><a href="#">›</a></div>
+          <select class="sel" style="min-width:96px;height:28px"><option>10 条/页</option>
+            <option>20 条/页</option><option>50 条/页</option></select>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

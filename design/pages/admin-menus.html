@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>菜单管理 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="side side-admin">
+    <div class="logo"><span class="lg">WX</span>维修工单平台</div>
+    <div class="grp">概览</div>
+    <a class="mi" href="admin-dashboard.html"><i class="ic ic-dashboard"></i>管理看板</a>
+    <div class="grp">基础数据</div>
+    <a class="mi" href="admin-users.html"><i class="ic ic-user"></i>用户管理</a>
+    <a class="mi" href="admin-roles.html"><i class="ic ic-role"></i>角色权限</a>
+    <a class="mi" href="admin-notices.html"><i class="ic ic-notice"></i>服务公告</a>
+    <a class="mi" href="admin-logs.html"><i class="ic ic-log"></i>操作日志</a>
+    <div class="side-foot">
+      <div class="nm">系统管理员</div>
+      <div class="who">admin · 平台管理员</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">系统 / <b>菜单管理</b></div>
+      <div class="sp"></div>
+      <a class="tb-btn" href="admin-notices.html"><i class="ic ic-message"></i></a>
+      <div class="me"><span class="av">管</span>admin</div>
+    </div>
+
+    <div class="page">
+      <div class="phead">
+        <div><h1>菜单管理</h1><p>维护侧栏菜单的名称、路由与排序。该页不出现在侧栏，从右上角用户下拉进入</p></div>
+        <div class="sp"></div>
+        <button class="btn btn-primary">新增菜单</button>
+      </div>
+
+      <div class="alert a-info" style="margin-bottom:16px">
+        <i class="ic ic-menu"></i>
+        <span class="grow">停用菜单只会让侧栏隐藏该项，不回收接口权限；权限仍由角色配置决定。</span>
+      </div>
+
+      <div class="card">
+        <table class="tb">
+          <thead><tr><th>菜单名称</th><th>路由</th><th>所属角色</th><th class="r">排序</th>
+            <th>状态</th><th class="op">操作</th></tr></thead>
+          <tbody>
+            <tr><td><i class="ic ic-dashboard" style="color:#27507C"></i> 管理看板</td>
+              <td class="mono sm muted">/admin/dashboard</td><td class="sm">平台管理员</td>
+              <td class="r num">1</td><td><span class="tag t-green">启用</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td><i class="ic ic-user" style="color:#27507C"></i> 用户管理</td>
+              <td class="mono sm muted">/admin/users</td><td class="sm">平台管理员</td>
+              <td class="r num">2</td><td><span class="tag t-green">启用</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td><i class="ic ic-dispatch" style="color:#27507C"></i> 调度看板</td>
+              <td class="mono sm muted">/dispatcher/board</td><td class="sm">调度员</td>
+              <td class="r num">1</td><td><span class="tag t-green">启用</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td><i class="ic ic-order" style="color:#27507C"></i> 工单派单</td>
+              <td class="mono sm muted">/dispatcher/orders</td><td class="sm">调度员</td>
+              <td class="r num">2</td><td><span class="tag t-green">启用</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td><i class="ic ic-tool" style="color:#27507C"></i> 我的任务</td>
+              <td class="mono sm muted">/technician/tasks</td><td class="sm">维修师傅</td>
+              <td class="r num">2</td><td><span class="tag t-green">启用</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td><i class="ic ic-part" style="color:#27507C"></i> 备件查询</td>
+              <td class="mono sm muted">/technician/parts</td><td class="sm">维修师傅</td>
+              <td class="r num">3</td><td><span class="tag t-green">启用</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td><i class="ic ic-stock" style="color:#27507C"></i> 备件库存</td>
+              <td class="mono sm muted">/warehouse/parts</td><td class="sm">仓库</td>
+              <td class="r num">2</td><td><span class="tag t-green">启用</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a></td></tr>
+            <tr><td><i class="ic ic-log" style="color:#27507C"></i> 出入库流水</td>
+              <td class="mono sm muted">/warehouse/logs</td><td class="sm">仓库</td>
+              <td class="r num">3</td><td><span class="tag t-gray">停用</span></td>
+              <td class="op"><a class="btn-text" href="#">编辑</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

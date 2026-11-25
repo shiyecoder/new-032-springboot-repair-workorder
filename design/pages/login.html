@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>登录 · 上门维修工单与备件管理系统</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<div class="login">
+  <div class="art">
+    <div>
+      <div class="logo" style="padding:0 0 40px;font-size:14px">
+        <span class="lg">WX</span><b style="font-weight:600">上门维修工单平台</b>
+      </div>
+      <h1>派单有据<br>备件有账</h1>
+      <div class="sub">从客户在线报修、调度派单、师傅上门报价，到仓库领料出库与客户确认支付，
+        一张工单贯穿全流程。库存实时联动，返修自动免上门费。</div>
+      <div class="tags">
+        <span>工单全流程</span><span>报价与领料联动</span><span>库存预警</span><span>返修识别</span>
+      </div>
+    </div>
+    <div class="ft">© 2026 上门维修工单与备件管理系统 · 毕业设计演示</div>
+  </div>
+
+  <div class="form-side">
+    <h2>登录</h2>
+    <div class="hint">不同角色进入各自的工作台</div>
+    <div class="form">
+      <div class="frow">
+        <div class="lb">账号</div>
+        <div class="ctl"><input class="inp" value="admin" placeholder="请输入账号"></div>
+      </div>
+      <div class="frow">
+        <div class="lb">密码</div>
+        <div class="ctl">
+          <input class="inp" type="password" value="admin123" placeholder="请输入密码">
+          <div class="hint">admin 密码 admin123，其余账号均为 123456</div>
+        </div>
+      </div>
+      <div class="frow">
+        <div class="lb"></div>
+        <div class="ctl">
+          <button class="btn btn-primary" style="width:100%;height:38px"
+            onclick="location.href='admin-dashboard.html'">登 录</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="accounts">
+      <a href="admin-dashboard.html"><span><b>admin</b> 平台管理员</span><span class="xs">→</span></a>
+      <a href="dispatcher-board.html"><span><b>dispatcher01</b> 调度员</span><span class="xs">→</span></a>
+      <a href="tech-board.html"><span><b>tech01</b> 维修师傅</span><span class="xs">→</span></a>
+      <a href="wh-board.html"><span><b>warehouse01</b> 仓库</span><span class="xs">→</span></a>
+      <a href="cust-home.html" style="grid-column:span 2"><span><b>customer01</b> 客户 · 沈女士</span><span class="xs">→</span></a>
+    </div>
+  </div>
+</div>
+</body>
+</html>

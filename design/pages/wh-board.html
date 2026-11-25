@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>仓库看板 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="side side-wh">
+    <div class="logo"><span class="lg">WX</span>维修工单平台</div>
+    <div class="grp">仓库</div>
+    <a class="mi on" href="wh-board.html"><i class="ic ic-dashboard"></i>仓库看板</a>
+    <a class="mi" href="wh-parts.html"><i class="ic ic-stock"></i>备件库存</a>
+    <a class="mi" href="wh-logs.html"><i class="ic ic-log"></i>出入库流水</a>
+    <div class="side-foot">
+      <div class="nm">何美玲</div>
+      <div class="who">warehouse01 · 仓库管理员</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">仓库 / <b>仓库看板</b></div>
+      <div class="sp"></div>
+      <a class="tb-btn" href="admin-notices.html"><i class="ic ic-notice"></i></a>
+      <div class="me"><span class="av">何</span>何美玲</div>
+    </div>
+
+    <div class="page">
+      <div class="phead">
+        <div><h1>仓库看板</h1><p>2026-11-03 · 备件 14 种 · 库存总量 982 件</p></div>
+        <div class="sp"></div>
+        <a class="btn btn-ghost" href="wh-logs.html">查看流水</a>
+        <a class="btn btn-primary" href="wh-parts.html">备件入库</a>
+      </div>
+
+      <div class="alert a-warn" style="margin-bottom:16px">
+        <i class="ic ic-stock"></i>
+        <span class="grow">2 项备件低于预警线：镁棒（4/6）、漏电保护器（3/8），可能影响后续派工。</span>
+        <a class="btn-text" href="wh-parts.html">去补货</a>
+      </div>
+
+      <div class="dash">
+        <div class="mcard s3">
+          <div class="lb"><i class="ic ic-stock"></i>库存总量</div>
+          <div class="vl">982</div>
+          <div class="ft">14 种备件 · 货值约 ¥48,600</div>
+        </div>
+        <div class="mcard s3">
+          <div class="lb"><i class="ic ic-part"></i>今日领用</div>
+          <div class="vl vl-accent">9</div>
+          <div class="ft">涉及 5 张工单 · ¥486.00</div>
+        </div>
+        <div class="mcard s3">
+          <div class="lb"><i class="ic ic-warehouse"></i>今日入库</div>
+          <div class="vl vl-green">30</div>
+          <div class="ft">1 笔 · 空调电容 CD-35uF</div>
+        </div>
+        <div class="mcard s3">
+          <div class="lb"><i class="ic ic-notice"></i>低库存项</div>
+          <div class="vl vl-warn">2</div>
+          <div class="ft">需尽快补货</div>
+        </div>
+
+        <div class="card s7">
+          <div class="card-h"><h2>低库存与待补货</h2><div class="sp"></div>
+            <a class="btn-text" href="wh-parts.html">全部备件 →</a></div>
+          <table class="tb">
+            <thead><tr><th>备件</th><th>型号</th><th class="r">库存</th><th class="r">预警线</th>
+              <th>近 30 天消耗</th><th class="op">操作</th></tr></thead>
+            <tbody>
+              <tr><td>镁棒</td><td class="mono sm muted">MG-220</td>
+                <td class="r num" style="color:#B8433A">4</td><td class="r num">6</td>
+                <td class="sm muted">11</td>
+                <td class="op"><button class="btn btn-primary btn-sm">入库</button></td></tr>
+              <tr><td>漏电保护器</td><td class="mono sm muted">LC-16A</td>
+                <td class="r num" style="color:#B8433A">3</td><td class="r num">8</td>
+                <td class="sm muted">7</td>
+                <td class="op"><button class="btn btn-primary btn-sm">入库</button></td></tr>
+              <tr><td>排水泵</td><td class="mono sm muted">DP-10</td>
+                <td class="r num">9</td><td class="r num">6</td>
+                <td class="sm muted">5</td>
+                <td class="op"><button class="btn btn-ghost btn-sm">入库</button></td></tr>
+            </tbody>
+          </table>
+
+          <div class="card-h mt20"><h2>今日出入库</h2><span class="sub">按时间倒序</span></div>
+          <table class="tb">
+            <thead><tr><th style="width:74px">时间</th><th>类型</th><th>备件</th>
+              <th class="r">数量</th><th class="r">结存</th><th>关联工单 / 说明</th></tr></thead>
+            <tbody>
+              <tr><td class="sm muted mono">09:56</td><td><span class="tag t-green">入库</span></td>
+                <td>压缩机启动电容 CD-35uF</td><td class="r num" style="color:#2E7D5B">+30</td>
+                <td class="r num">48</td><td class="sm muted">采购入库 · 单号 PO20261103001</td></tr>
+              <tr><td class="sm muted mono">09:12</td><td><span class="tag t-orange">领用</span></td>
+                <td>压缩机启动电容 CD-35uF</td><td class="r num" style="color:#B8433A">-1</td>
+                <td class="r num">18</td>
+                <td class="sm mono" style="color:#27507C">WX202611021640120578</td></tr>
+              <tr><td class="sm muted mono">09:12</td><td><span class="tag t-orange">领用</span></td>
+                <td>空调冷媒 R32</td><td class="r num" style="color:#B8433A">-1</td>
+                <td class="r num">12</td>
+                <td class="sm mono" style="color:#27507C">WX202611021640120578</td></tr>
+              <tr><td class="sm muted mono">08:40</td><td><span class="tag t-blue">盘点</span></td>
+                <td>冰箱温控器 WK-320</td><td class="r num">0</td>
+                <td class="r num">24</td><td class="sm muted">月度盘点 · 账面与实物一致</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card s5">
+          <div class="card-h"><h2>库存结构</h2></div>
+          <div style="display:flex;align-items:center;gap:18px">
+            <div style="width:126px;height:126px;border-radius:50%;flex:0 0 126px;
+              background:conic-gradient(#27507C 0 38%,#E07B39 38% 62%,#2E7D5B 62% 80%,#C08A2E 80% 100%);
+              display:grid;place-items:center">
+              <div style="width:84px;height:84px;border-radius:50%;background:#fff;display:grid;place-items:center">
+                <div style="text-align:center">
+                  <div style="font-size:19px;font-weight:600">982</div>
+                  <div class="xs dim">件</div>
+                </div>
+              </div>
+            </div>
+            <div style="flex:1;font-size:13px;line-height:25px">
+              <div class="row"><span class="dot" style="background:#27507C"></span>电气件
+                <span class="grow"></span><span class="num">372</span></div>
+              <div class="row"><span class="dot" style="background:#E07B39"></span>压缩机件
+                <span class="grow"></span><span class="num">236</span></div>
+              <div class="row"><span class="dot" style="background:#2E7D5B"></span>水路件
+                <span class="grow"></span><span class="num">188</span></div>
+              <div class="row"><span class="dot" style="background:#C08A2E"></span>耗材
+                <span class="grow"></span><span class="num">186</span></div>
+            </div>
+          </div>
+
+          <div class="card-h mt20"><h2 style="font-size:15px">待结算领用</h2></div>
+          <div class="tl">
+            <div class="it first"><div class="tm">10-31 16:05 · 陈志强</div>
+              <div class="tx">镁棒 MG-220 × 2（¥90.00）
+                <div class="xs dim mono" style="color:#27507C">WX202610310930225517 · 已完工待结算</div></div></div>
+            <div class="it"><div class="tm">10-30 11:20 · 王海</div>
+              <div class="tx">漏电保护器 LC-16A × 1（¥58.00）
+                <div class="xs dim mono" style="color:#27507C">WX202610301120334401 · 已完工待结算</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

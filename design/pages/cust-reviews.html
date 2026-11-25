@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>我的评价 · 上门维修服务</title>
+<link rel="stylesheet" href="../assets/app.css">
+<style>
+.stars{color:#C08A2E;font-size:15px;letter-spacing:3px}
+.rev{background:#fff;border-radius:10px;box-shadow:var(--sh-card);padding:18px}
+.rev .h{display:flex;align-items:center;gap:10px}
+.rev .nx{font-size:13px;color:var(--text-2);margin-top:10px;line-height:22px}
+.rev .meta{font-size:12px;color:var(--text-3);margin-top:10px}
+.rate{display:flex;gap:6px;font-size:24px;color:#DDE4EC;cursor:pointer}
+.rate .on{color:#C08A2E}
+</style>
+</head>
+<body>
+<div class="portal-top">
+  <div class="logo"><span class="lg">WX</span><b style="font-weight:600">上门维修服务</b></div>
+  <div class="nav">
+    <a href="cust-home.html">首页</a>
+    <a href="cust-repair.html">在线报修</a>
+    <a href="cust-orders.html">我的工单</a>
+    <a class="on" href="cust-reviews.html">我的评价</a>
+    <a href="cust-notices.html">服务公告</a>
+  </div>
+  <div class="me"><span class="av">沈</span>沈女士</div>
+</div>
+
+<div class="wrap">
+  <div class="phead">
+    <div><h1>我的评价</h1><p>已评价 3 次 · 待评价 1 次 · 平均 4.7 分</p></div>
+  </div>
+
+  <div class="two-col" style="display:grid;grid-template-columns:1fr 380px;gap:16px;align-items:start">
+    <div>
+      <div class="card">
+        <div class="card-h"><h2>待评价</h2><span class="sub">工单完成后 7 天内可评价</span></div>
+        <div class="ocard">
+          <div class="l1"><span class="no">WX202610121022338820</span>
+            <span class="tag t-green">已完成</span>
+            <span class="sp"></span><span class="xs dim">10-12 17:05 完成</span></div>
+          <div class="ttl">冰箱结霜严重 · 双门 260L</div>
+          <div class="meta"><span><i class="ic ic-technician"></i> 师傅 赵鹏</span>
+            <span><i class="ic ic-pay"></i> ¥260.00 已支付</span>
+            <span>距可评价截止还有 4 天</span></div>
+        </div>
+      </div>
+
+      <div class="card mt16">
+        <div class="card-h"><h2>历史评价</h2><div class="sp"></div>
+          <select class="sel" style="min-width:120px;height:30px"><option>全部评分</option>
+            <option>5 星</option><option>4 星</option><option>3 星及以下</option></select>
+        </div>
+
+        <div style="display:grid;gap:14px">
+          <div class="rev">
+            <div class="h">
+              <b style="font-weight:500">空调异响 · 挂机 1 匹</b>
+              <span class="tag t-green">已完成</span>
+              <span class="sp" style="flex:1"></span>
+              <span class="stars">★★★★★</span>
+            </div>
+            <div class="nx">上门很准时，提前 10 分钟打了电话。师傅带了工具和备件，检查出是风扇轴承缺油，加完油顺手把滤网也洗了。收费和报价一致，没有加价。</div>
+            <div class="meta">师傅 李国栋 · 10-28 15:20 完成 · 评价于 10-28 20:12</div>
+          </div>
+
+          <div class="rev">
+            <div class="h">
+              <b style="font-weight:500">热水器不出热水 · 燃气 16L</b>
+              <span class="tag t-green">已完成</span>
+              <span class="sp" style="flex:1"></span>
+              <span class="stars">★★★★☆</span>
+            </div>
+            <div class="nx">问题解决了，是点火针积碳。不过师傅来得比约定时间晚了半小时，路上堵车能理解，希望下次能提前说一声。</div>
+            <div class="meta">师傅 王海 · 09-28 16:40 完成 · 评价于 09-29 09:05</div>
+          </div>
+
+          <div class="rev">
+            <div class="h">
+              <b style="font-weight:500">洗衣机脱水异响 · 滚筒 10kg</b>
+              <span class="tag t-green">已完成</span>
+              <span class="sp" style="flex:1"></span>
+              <span class="stars">★★★★★</span>
+            </div>
+            <div class="nx">换了排水泵，噪音消失了。师傅讲解得很清楚，还教了平时怎么清理滤网。</div>
+            <div class="meta">师傅 赵鹏 · 09-15 11:30 完成 · 评价于 09-15 18:40</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-h"><h2>写评价</h2></div>
+      <div class="sm muted" style="margin-bottom:14px">
+        工单 WX202610121022338820 · 冰箱结霜严重 · 师傅 赵鹏
+      </div>
+
+      <div class="form">
+        <div class="frow" style="grid-template-columns:64px 1fr">
+          <div class="lb">评分</div>
+          <div class="ctl">
+            <div class="rate"><span class="on">★</span><span class="on">★</span><span class="on">★</span>
+              <span class="on">★</span><span class="on">★</span></div>
+            <div class="hint">5 分 · 非常满意</div>
+          </div>
+        </div>
+        <div class="frow" style="grid-template-columns:64px 1fr">
+          <div class="lb">评价内容</div>
+          <div class="ctl">
+            <textarea class="inp" rows="5" maxlength="300"
+              placeholder="说说师傅的上门速度、服务态度和维修效果"></textarea>
+            <div class="cnt">已输入 0/300</div>
+          </div>
+        </div>
+        <div class="frow" style="grid-template-columns:64px 1fr">
+          <div class="lb"></div>
+          <div class="ctl">
+            <div class="row" style="justify-content:flex-end;gap:10px">
+              <a class="btn btn-ghost" href="cust-orders.html">稍后再说</a>
+              <button class="btn btn-primary">提交评价</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="alert a-info mt20 xs" style="padding:8px 12px">
+        <i class="ic ic-message"></i>
+        <span class="grow">评价提交后不可修改，会展示给调度与师傅本人。</span>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

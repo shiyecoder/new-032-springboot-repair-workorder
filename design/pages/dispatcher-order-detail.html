@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>工单详情 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+<style>
+body{background:#F4F6F9}
+.back{position:fixed;inset:0;background:#F4F6F9;filter:blur(1px);opacity:.9}
+.back .bar{height:56px;background:#fff;border-bottom:1px solid #DDE4EC}
+.back .content{padding:24px;max-width:1100px}
+.back .blk{height:120px;background:#fff;border-radius:10px;margin-bottom:16px;box-shadow:0 1px 3px rgba(30,42,54,.06)}
+.overlay{background:rgba(20,30,40,.28);display:flex;justify-content:flex-end;align-items:stretch}
+.drawer{border-radius:0;height:100vh;width:760px;display:flex;flex-direction:column;box-shadow:-8px 0 28px rgba(20,30,40,.18)}
+.drawer-b{max-height:none;flex:1}
+.sec+.sec{margin-top:22px}
+.sec-t{font-size:13px;font-weight:600;color:var(--text-2);margin-bottom:12px;letter-spacing:.2px}
+</style>
+</head>
+<body>
+<div class="back">
+  <div class="bar"></div>
+  <div class="content"><div class="blk"></div><div class="blk" style="height:420px"></div></div>
+</div>
+
+<div class="overlay">
+  <div class="drawer">
+    <div class="drawer-h">
+      <div>
+        <h2>工单 WX202611031021453301</h2>
+        <div class="sm dim" style="margin-top:2px">2026-11-03 10:21 提交 · 浦东新区 花木路</div>
+      </div>
+      <div class="sp"></div>
+      <span class="tag t-yellow">待派单</span>
+      <span class="tag t-orange">加急</span>
+      <a href="dispatcher-orders.html" style="color:var(--text-3);font-size:20px;line-height:1;padding:0 4px">×</a>
+    </div>
+
+    <div class="drawer-b">
+      <div class="steps" style="margin-bottom:24px">
+        <div class="step cur"><div class="cir">1</div>待派单</div>
+        <div class="step"><div class="cir">2</div>已上门</div>
+        <div class="step"><div class="cir">3</div>已报价</div>
+        <div class="step"><div class="cir">4</div>维修中</div>
+        <div class="step"><div class="cir">5</div>已完成</div>
+      </div>
+
+      <div class="alert a-err" style="margin-bottom:20px">
+        <i class="ic ic-visit"></i>
+        <span class="grow">紧急工单已等待 24 分钟。超过 2 小时未接单将自动改派，请尽快指派师傅。</span>
+      </div>
+
+      <div class="sec">
+        <div class="sec-t">报修信息</div>
+        <div class="dl">
+          <div class="it"><span class="k">故障类型</span><span class="v">空调不制冷</span></div>
+          <div class="it"><span class="k">机型</span><span class="v">挂机 1.5 匹 · 格力 KFR-35GW</span></div>
+          <div class="it"><span class="k">联系人</span><span class="v">沈女士</span></div>
+          <div class="it"><span class="k">手机号</span><span class="v mono">138****6021</span></div>
+          <div class="it full"><span class="k">地址</span><span class="v">上海市浦东新区花木路 1128 弄 6 号 1802 室</span></div>
+          <div class="it"><span class="k">期望上门</span><span class="v">2026-10-29 上午</span></div>
+          <div class="it"><span class="k">返修标记</span><span class="v dim">否 · 该客户近 7 天无同类故障</span></div>
+          <div class="it full"><span class="k">故障描述</span>
+            <span class="v">开机后出风但不制冷，室外机风扇转但压缩机声音闷，昨晚开始出现，遥控器显示 16 度也无效果。</span></div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <div class="sec-t">派单</div>
+        <div class="alert a-info">
+          <i class="ic ic-technician"></i>
+          <span class="grow">推荐师傅按「技能匹配 → 在手单量升序 → 评分降序」排序，前 3 位可直接指派。</span>
+        </div>
+        <table class="tb" style="margin-top:12px">
+          <thead><tr><th>师傅</th><th>技能匹配</th><th class="r">在手</th><th class="r">评分</th><th class="op">操作</th></tr></thead>
+          <tbody>
+            <tr><td>李国栋</td><td class="sm"><span class="tag t-green">空调</span></td>
+              <td class="r num">1</td><td class="r num">4.7</td>
+              <td class="op"><button class="btn btn-primary btn-sm">指派</button></td></tr>
+            <tr><td>陈志强</td><td class="sm"><span class="tag t-green">空调</span> <span class="tag t-gray">冰箱</span></td>
+              <td class="r num">2</td><td class="r num">4.9</td>
+              <td class="op"><button class="btn btn-ghost btn-sm">指派</button></td></tr>
+            <tr><td>孙磊</td><td class="sm"><span class="tag t-green">空调</span></td>
+              <td class="r num">0</td><td class="r num">4.4</td>
+              <td class="op"><button class="btn btn-ghost btn-sm" disabled>休息中</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="sec">
+        <div class="sec-t">报价与备件</div>
+        <div class="dim sm">尚未报价。师傅上门检查后才能提交报价，客户确认前不可施工、不可领料。</div>
+      </div>
+
+      <div class="sec">
+        <div class="sec-t">操作日志</div>
+        <div class="tl">
+          <div class="it first"><div class="tm">10:21 · 客户 沈女士</div><div class="tx">创建报修工单，标记为加急</div></div>
+          <div class="it"><div class="tm">10:22 · 系统</div><div class="tx">匹配到 3 位可指派师傅（技能含空调）</div></div>
+          <div class="it"><div class="tm">10:21 · 系统</div><div class="tx">工单进入待派单队列，开始计时</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="drawer-f">
+      <a class="btn btn-ghost" href="dispatcher-orders.html">关闭</a>
+      <button class="btn btn-danger">取消工单</button>
+      <button class="btn btn-primary">立即派单</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

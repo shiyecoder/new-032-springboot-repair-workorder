@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>工单派单 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="side side-disp">
+    <div class="logo"><span class="lg">WX</span>维修工单平台</div>
+    <div class="grp">调度</div>
+    <a class="mi" href="dispatcher-board.html"><i class="ic ic-dashboard"></i>调度看板</a>
+    <a class="mi on" href="dispatcher-orders.html"><i class="ic ic-order"></i>工单派单</a>
+    <a class="mi" href="dispatcher-technicians.html"><i class="ic ic-technician"></i>师傅管理</a>
+    <a class="mi" href="dispatcher-revisit.html"><i class="ic ic-revisit"></i>返修回访</a>
+    <a class="mi" href="dispatcher-reports.html"><i class="ic ic-report"></i>统计报表</a>
+    <div class="side-foot">
+      <div class="nm">郑维</div>
+      <div class="who">dispatcher01 · 调度员</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">调度 / <b>工单派单</b></div>
+      <div class="sp"></div>
+      <a class="tb-btn" href="admin-notices.html"><i class="ic ic-notice"></i></a>
+      <div class="me"><span class="av">郑</span>郑维</div>
+    </div>
+
+    <div class="page">
+      <div class="phead">
+        <div><h1>工单派单</h1><p>共 40 张工单 · 待派单 6 张</p></div>
+        <div class="sp"></div>
+        <button class="btn btn-ghost">导出</button>
+      </div>
+
+      <div class="card">
+        <div class="filters">
+          <div class="seg">
+            <a class="on" href="#">全部 40</a><a href="#">待派单 6</a><a href="#">进行中 12</a>
+            <a href="#">已完成 20</a><a href="#">已取消 2</a>
+          </div>
+          <div class="sp" style="flex:1"></div>
+          <input class="inp" placeholder="工单号 / 客户 / 手机号" style="min-width:200px">
+          <select class="sel"><option>全部故障类型</option><option>空调</option><option>热水器</option>
+            <option>冰箱</option><option>洗衣机</option></select>
+          <select class="sel"><option>全部优先级</option><option>普通</option><option>加急</option></select>
+          <button class="btn btn-ghost">查询</button>
+        </div>
+
+        <table class="tb">
+          <thead>
+            <tr><th>工单号</th><th>故障类型 / 机型</th><th>客户</th><th>区域</th><th>师傅</th>
+              <th>状态</th><th>优先级</th><th>提交时间</th><th class="op">操作</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a class="mono" style="color:#27507C" href="dispatcher-order-detail.html">WX202611031021453301</a></td>
+              <td>空调不制冷<div class="xs dim">挂机 1.5 匹</div></td>
+              <td>沈女士<div class="xs dim">138****6021</div></td>
+              <td class="sm">浦东新区</td><td class="sm dim">未派</td>
+              <td><span class="tag t-yellow">待派单</span></td>
+              <td><span class="tag t-orange">加急</span></td>
+              <td class="sm muted mono">11-03 10:21</td>
+              <td class="op"><a class="btn btn-primary btn-sm" href="dispatcher-orders.html">派单</a></td>
+            </tr>
+            <tr>
+              <td><a class="mono" style="color:#27507C" href="dispatcher-order-detail.html">WX202611030918401526</a></td>
+              <td>热水器不出热水<div class="xs dim">燃气 16L</div></td>
+              <td>李女士<div class="xs dim">138****7734</div></td>
+              <td class="sm">徐汇区</td><td class="sm dim">未派</td>
+              <td><span class="tag t-yellow">待派单</span></td>
+              <td><span class="tag t-orange">加急</span></td>
+              <td class="sm muted mono">11-03 09:18</td>
+              <td class="op"><a class="btn btn-primary btn-sm" href="dispatcher-orders.html">派单</a></td>
+            </tr>
+            <tr>
+              <td><a class="mono" style="color:#27507C" href="dispatcher-order-detail.html">WX202611030847126640</a></td>
+              <td>冰箱不制冷<div class="xs dim">对开门 550L</div></td>
+              <td>王先生<div class="xs dim">138****2290</div></td>
+              <td class="sm">静安区</td><td class="sm dim">未派</td>
+              <td><span class="tag t-yellow">待派单</span></td>
+              <td><span class="tag t-gray">普通</span></td>
+              <td class="sm muted mono">11-03 08:47</td>
+              <td class="op"><a class="btn btn-primary btn-sm" href="dispatcher-orders.html">派单</a></td>
+            </tr>
+            <tr>
+              <td><a class="mono" style="color:#27507C" href="dispatcher-order-detail.html">WX202611021640120578</a></td>
+              <td>空调漏水<div class="xs dim">柜机 3 匹</div></td>
+              <td>赵女士<div class="xs dim">138****8812</div></td>
+              <td class="sm">长宁区</td><td class="sm">陈志强</td>
+              <td><span class="tag t-yellow">已报价</span></td>
+              <td><span class="tag t-gray">普通</span></td>
+              <td class="sm muted mono">11-02 16:40</td>
+              <td class="op"><a class="btn-text" href="dispatcher-order-detail.html">详情</a>　
+                <a class="btn-text" href="#">催确认</a></td>
+            </tr>
+            <tr>
+              <td><a class="mono" style="color:#27507C" href="dispatcher-order-detail.html">WX202611021532089912</a></td>
+              <td>洗衣机脱水异响<div class="xs dim">滚筒 10kg</div></td>
+              <td>陈女士<div class="xs dim">138****4417</div></td>
+              <td class="sm">闵行区</td><td class="sm">王海</td>
+              <td><span class="tag t-orange">维修中</span></td>
+              <td><span class="tag t-gray">普通</span></td>
+              <td class="sm muted mono">11-02 15:32</td>
+              <td class="op"><a class="btn-text" href="dispatcher-order-detail.html">详情</a></td>
+            </tr>
+            <tr>
+              <td><a class="mono" style="color:#27507C" href="dispatcher-order-detail.html">WX202611020945331208</a></td>
+              <td>热水器打不着火<div class="xs dim">燃气 12L</div></td>
+              <td>孙先生<div class="xs dim">138****3365</div></td>
+              <td class="sm">普陀区</td><td class="sm">周建</td>
+              <td><span class="tag t-blue">已上门</span></td>
+              <td><span class="tag t-gray">普通</span></td>
+              <td class="sm muted mono">11-02 09:45</td>
+              <td class="op"><a class="btn-text" href="dispatcher-order-detail.html">详情</a></td>
+            </tr>
+            <tr>
+              <td><a class="mono" style="color:#27507C" href="dispatcher-order-detail.html">WX202611011408220671</a></td>
+              <td>空调不制冷<div class="xs dim">挂机 1 匹</div></td>
+              <td>刘女士<div class="xs dim">138****9081</div></td>
+              <td class="sm">黄浦区</td><td class="sm">李国栋</td>
+              <td><span class="tag t-green">已完成</span></td>
+              <td><span class="tag t-gray">普通</span></td>
+              <td class="sm muted mono">11-01 14:08</td>
+              <td class="op"><a class="btn-text" href="dispatcher-order-detail.html">详情</a></td>
+            </tr>
+            <tr>
+              <td><a class="mono" style="color:#27507C" href="dispatcher-order-detail.html">WX202610311620441155</a></td>
+              <td>冰箱结霜严重<div class="xs dim">双门 320L</div></td>
+              <td>吴先生<div class="xs dim">138****5528</div></td>
+              <td class="sm">杨浦区</td><td class="sm">赵鹏</td>
+              <td><span class="tag t-green">已完成</span></td>
+              <td><span class="tag t-gray">普通</span></td>
+              <td class="sm muted mono">10-31 16:20</td>
+              <td class="op"><a class="btn-text" href="dispatcher-order-detail.html">详情</a></td>
+            </tr>
+            <tr class="cancel">
+              <td class="mono">WX202610301012337740</td>
+              <td>洗衣机不进水<div class="xs dim">波轮 8kg</div></td>
+              <td>郑女士<div class="xs dim">138****6613</div></td>
+              <td class="sm">宝山区</td><td class="sm">—</td>
+              <td><span class="tag t-red">已取消</span></td>
+              <td><span class="tag t-gray">普通</span></td>
+              <td class="sm mono">10-30 10:12</td>
+              <td class="op"><a class="btn-text" href="dispatcher-order-detail.html">详情</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="pager"><span>共 40 条</span>
+          <div class="pg"><a href="#">‹</a><a class="on" href="#">1</a><a href="#">2</a><a href="#">3</a>
+            <a href="#">4</a><a href="#">›</a></div>
+          <select class="sel" style="min-width:96px;height:28px"><option>10 条/页</option>
+            <option>20 条/页</option></select>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

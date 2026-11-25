@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>在线报修 · 上门维修服务</title>
+<link rel="stylesheet" href="../assets/app.css">
+<style>
+.two-col{display:grid;grid-template-columns:1fr 330px;gap:16px;align-items:start}
+.radio{display:flex;gap:10px;flex-wrap:wrap}
+.radio label{border:1px solid var(--line);border-radius:6px;padding:7px 16px;font-size:13px;cursor:pointer;
+  color:var(--text-2);background:#fff}
+.radio label.on{border-color:var(--brand);background:var(--brand-light);color:var(--brand);font-weight:500}
+.radio label.urgent.on{border-color:var(--accent);background:var(--accent-light);color:var(--accent-dark)}
+</style>
+</head>
+<body>
+<div class="portal-top">
+  <div class="logo"><span class="lg">WX</span><b style="font-weight:600">上门维修服务</b></div>
+  <div class="nav">
+    <a href="cust-home.html">首页</a>
+    <a class="on" href="cust-repair.html">在线报修</a>
+    <a href="cust-orders.html">我的工单</a>
+    <a href="cust-reviews.html">我的评价</a>
+    <a href="cust-notices.html">服务公告</a>
+  </div>
+  <div class="me"><span class="av">沈</span>沈女士</div>
+</div>
+
+<div class="wrap">
+  <div style="margin-bottom:20px">
+    <h1 style="font-size:22px;font-weight:600">在线报修</h1>
+    <p class="sm muted mt8">填写故障信息与上门时间，调度会在 2 小时内联系您确认。带 <span style="color:#B8433A">*</span> 为必填。</p>
+  </div>
+
+  <div class="two-col">
+    <div class="card">
+      <div class="form">
+        <div class="frow">
+          <div class="lb"><span style="color:#B8433A">*</span> 故障类型</div>
+          <div class="ctl">
+            <div class="radio">
+              <label class="on">空调</label><label>热水器</label><label>冰箱</label>
+              <label>洗衣机</label><label>小家电</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="frow">
+          <div class="lb"><span style="color:#B8433A">*</span> 设备机型</div>
+          <div class="ctl">
+            <input class="inp" value="格力 KFR-35GW 挂机 1.5 匹">
+            <div class="hint">写明品牌与大致型号，便于师傅提前备件</div>
+          </div>
+        </div>
+
+        <div class="frow">
+          <div class="lb"><span style="color:#B8433A">*</span> 联系人</div>
+          <div class="ctl"><input class="inp" value="沈女士"></div>
+        </div>
+
+        <div class="frow">
+          <div class="lb"><span style="color:#B8433A">*</span> 手机号</div>
+          <div class="ctl">
+            <input class="inp" value="13800136024">
+            <div class="hint">仅调度与上门师傅可见，列表页自动脱敏显示</div>
+          </div>
+        </div>
+
+        <div class="frow">
+          <div class="lb"><span style="color:#B8433A">*</span> 服务区域</div>
+          <div class="ctl">
+            <select class="sel"><option>浦东新区</option><option>黄浦区</option><option>徐汇区</option>
+              <option>长宁区</option><option>静安区</option><option>普陀区</option>
+              <option>闵行区</option><option>杨浦区</option><option>宝山区</option></select>
+          </div>
+        </div>
+
+        <div class="frow">
+          <div class="lb"><span style="color:#B8433A">*</span> 详细地址</div>
+          <div class="ctl"><input class="inp" value="花木路 1128 弄 6 号 1802 室"></div>
+        </div>
+
+        <div class="frow">
+          <div class="lb"><span style="color:#B8433A">*</span> 期望上门</div>
+          <div class="ctl">
+            <div class="two">
+              <input class="inp" type="date" value="2026-11-04">
+              <select class="sel"><option>上午（09:00-12:00）</option>
+                <option>下午（13:00-18:00）</option><option>全天均可</option></select>
+            </div>
+          </div>
+        </div>
+
+        <div class="frow">
+          <div class="lb">优先级</div>
+          <div class="ctl">
+            <div class="radio">
+              <label class="on">普通</label>
+              <label class="urgent">加急（2 小时内响应）</label>
+            </div>
+            <div class="hint">加急工单会优先派单，超过 2 小时未接单系统自动改派</div>
+          </div>
+        </div>
+
+        <div class="frow">
+          <div class="lb"><span style="color:#B8433A">*</span> 故障描述</div>
+          <div class="ctl">
+            <textarea class="inp" rows="4" maxlength="500">开机后出风但不制冷，室外机风扇转但压缩机声音闷，昨晚开始出现，遥控器显示 16 度也无效果。房间大概 18 平米，机器用了 4 年。</textarea>
+            <div class="cnt">已输入 68/500</div>
+          </div>
+        </div>
+
+        <div class="frow">
+          <div class="lb"></div>
+          <div class="ctl">
+            <div class="alert a-info" style="margin-bottom:4px">
+              <i class="ic ic-pay"></i>
+              <span class="grow">上门费 ¥30.00，检测后如需维修会先出具报价，客户确认后才施工。</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="frow">
+          <div class="lb"></div>
+          <div class="ctl">
+            <div class="row" style="justify-content:flex-end;gap:10px">
+              <a class="btn btn-ghost" href="cust-home.html">取消</a>
+              <a class="btn btn-primary" href="cust-orders.html">提交报修</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="card">
+        <div class="card-h"><h2>报修流程</h2></div>
+        <div class="tl">
+          <div class="it first"><div class="tm">第 1 步</div>
+            <div class="tx">提交报修<div class="xs dim">填写故障与上门时间</div></div></div>
+          <div class="it"><div class="tm">第 2 步</div>
+            <div class="tx">调度派单<div class="xs dim">2 小时内分配师傅</div></div></div>
+          <div class="it"><div class="tm">第 3 步</div>
+            <div class="tx">上门检测与报价<div class="xs dim">先检测后报价，不先动手</div></div></div>
+          <div class="it"><div class="tm">第 4 步</div>
+            <div class="tx">确认报价<div class="xs dim">确认后师傅才能施工、领料</div></div></div>
+          <div class="it"><div class="tm">第 5 步</div>
+            <div class="tx">完工支付与评价<div class="xs dim">按实际领用备件结算</div></div></div>
+        </div>
+      </div>
+
+      <div class="card mt16">
+        <div class="card-h"><h2>常见问题</h2></div>
+        <div style="display:grid;gap:12px;font-size:13px">
+          <div><b style="font-weight:500">上门费怎么算？</b>
+            <div class="dim xs mt8">标准 ¥30.00。7 天内同一故障再报修免收。</div></div>
+          <div><b style="font-weight:500">可以拒绝报价吗？</b>
+            <div class="dim xs mt8">可以。拒绝后只需支付上门费，师傅不会施工。</div></div>
+          <div><b style="font-weight:500">备件费怎么结算？</b>
+            <div class="dim xs mt8">按师傅实际领用的备件数量结算，报价中的备件费为预估。</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

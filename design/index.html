@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>原型索引 · 上门维修工单与备件管理系统</title>
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="idx">
+  <h1>上门维修工单与备件管理系统 · 原型</h1>
+  <div class="lead">NEW-032 · Spring Boot + Vue 3 · 共 25 个页面，覆盖客户、维修师傅、调度员、仓库、平台管理员五个角色。
+    设计规范见 <b>design-system.md</b> 与 <b>components.md</b>，图标见 <b>icons.svg</b>。</div>
+
+  <div class="grp-t">通用</div>
+  <div class="grid">
+    <a class="it" href="pages/login.html"><i class="ic ic-user"></i>
+      <span>登录<span class="d">五角色演示账号可直接进入</span></span></a>
+    <a class="it" href="pages/account.html"><i class="ic ic-role"></i>
+      <span>个人中心<span class="d">改资料 / 改密码 / 换头像</span></span></a>
+  </div>
+
+  <div class="grp-t">平台管理员</div>
+  <div class="grid">
+    <a class="it" href="pages/admin-dashboard.html"><i class="ic ic-dashboard"></i>
+      <span>管理看板<span class="d">6 张图 + 库存预警</span></span></a>
+    <a class="it" href="pages/admin-users.html"><i class="ic ic-user"></i>
+      <span>用户管理<span class="d">46 个账号 · 按角色筛选</span></span></a>
+    <a class="it" href="pages/admin-roles.html"><i class="ic ic-role"></i>
+      <span>角色权限<span class="d">五角色 × 菜单勾选</span></span></a>
+    <a class="it" href="pages/admin-menus.html"><i class="ic ic-menu"></i>
+      <span>菜单管理<span class="d">侧栏隐藏，从用户下拉进入</span></span></a>
+    <a class="it" href="pages/admin-notices.html"><i class="ic ic-notice"></i>
+      <span>服务公告<span class="d">发布 / 下线 / 草稿</span></span></a>
+    <a class="it" href="pages/admin-logs.html"><i class="ic ic-log"></i>
+      <span>操作日志<span class="d">关键动作留痕</span></span></a>
+  </div>
+
+  <div class="grp-t">调度员</div>
+  <div class="grid">
+    <a class="it" href="pages/dispatcher-board.html"><i class="ic ic-dashboard"></i>
+      <span>调度看板<span class="d">待派单 + 师傅在岗 + 超时告警</span></span></a>
+    <a class="it" href="pages/dispatcher-orders.html"><i class="ic ic-order"></i>
+      <span>工单派单<span class="d">40 张工单 · 状态分段筛选</span></span></a>
+    <a class="it" href="pages/dispatcher-order-detail.html"><i class="ic ic-order"></i>
+      <span>工单详情抽屉<span class="d">流程条 + 推荐师傅 + 日志</span></span></a>
+    <a class="it" href="pages/dispatcher-technicians.html"><i class="ic ic-technician"></i>
+      <span>师傅管理<span class="d">技能 / 区域 / 在手单量</span></span></a>
+    <a class="it" href="pages/dispatcher-revisit.html"><i class="ic ic-revisit"></i>
+      <span>返修回访<span class="d">7 天同故障免上门费</span></span></a>
+    <a class="it" href="pages/dispatcher-reports.html"><i class="ic ic-report"></i>
+      <span>统计报表<span class="d">区域分布 + 师傅绩效</span></span></a>
+  </div>
+
+  <div class="grp-t">维修师傅</div>
+  <div class="grid">
+    <a class="it" href="pages/tech-board.html"><i class="ic ic-dashboard"></i>
+      <span>工作台<span class="d">今日工单 + 公告 + 技能</span></span></a>
+    <a class="it" href="pages/tech-tasks.html"><i class="ic ic-tool"></i>
+      <span>我的任务<span class="d">接单 / 报价 / 领料 / 完工</span></span></a>
+    <a class="it" href="pages/tech-parts.html"><i class="ic ic-part"></i>
+      <span>备件查询<span class="d">只读库存 + 我的领用</span></span></a>
+  </div>
+
+  <div class="grp-t">仓库</div>
+  <div class="grid">
+    <a class="it" href="pages/wh-board.html"><i class="ic ic-dashboard"></i>
+      <span>仓库看板<span class="d">低库存 + 今日出入库</span></span></a>
+    <a class="it" href="pages/wh-parts.html"><i class="ic ic-stock"></i>
+      <span>备件库存<span class="d">入库 / 盘点 / 编辑</span></span></a>
+    <a class="it" href="pages/wh-logs.html"><i class="ic ic-log"></i>
+      <span>出入库流水<span class="d">变动前后库存可核对</span></span></a>
+  </div>
+
+  <div class="grp-t">客户门户</div>
+  <div class="grid">
+    <a class="it" href="pages/cust-home.html"><i class="ic ic-customer"></i>
+      <span>客户首页<span class="d">快捷入口 + 进行中工单</span></span></a>
+    <a class="it" href="pages/cust-repair.html"><i class="ic ic-visit"></i>
+      <span>在线报修<span class="d">故障 / 地址 / 期望上门</span></span></a>
+    <a class="it" href="pages/cust-orders.html"><i class="ic ic-order"></i>
+      <span>我的工单<span class="d">确认报价 / 支付 / 返修</span></span></a>
+    <a class="it" href="pages/cust-reviews.html"><i class="ic ic-message"></i>
+      <span>我的评价<span class="d">打分 + 留言</span></span></a>
+    <a class="it" href="pages/cust-notices.html"><i class="ic ic-notice"></i>
+      <span>服务公告<span class="d">活动 / 指南 / 价格</span></span></a>
+  </div>
+
+  <div style="margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--text-3)">
+    原型为纯静态 HTML + CSS，双击任一页面即可浏览，页面之间可点击跳转。
+  </div>
+</div>
+</body>
+</html>

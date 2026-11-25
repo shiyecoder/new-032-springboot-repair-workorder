@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>服务公告 · 上门维修工单平台</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="side side-admin">
+    <div class="logo"><span class="lg">WX</span>维修工单平台</div>
+    <div class="grp">概览</div>
+    <a class="mi" href="admin-dashboard.html"><i class="ic ic-dashboard"></i>管理看板</a>
+    <div class="grp">基础数据</div>
+    <a class="mi" href="admin-users.html"><i class="ic ic-user"></i>用户管理</a>
+    <a class="mi" href="admin-roles.html"><i class="ic ic-role"></i>角色权限</a>
+    <a class="mi on" href="admin-notices.html"><i class="ic ic-notice"></i>服务公告</a>
+    <a class="mi" href="admin-logs.html"><i class="ic ic-log"></i>操作日志</a>
+    <div class="side-foot">
+      <div class="nm">系统管理员</div>
+      <div class="who">admin · 平台管理员</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">基础数据 / <b>服务公告</b></div>
+      <div class="sp"></div>
+      <a class="tb-btn" href="admin-notices.html"><i class="ic ic-message"></i></a>
+      <div class="me"><span class="av">管</span>admin</div>
+    </div>
+
+    <div class="page">
+      <div class="phead">
+        <div><h1>服务公告</h1><p>已发布的公告会显示在客户门户首页与师傅工作台</p></div>
+        <div class="sp"></div>
+        <button class="btn btn-primary">发布公告</button>
+      </div>
+
+      <div class="card">
+        <div class="filters">
+          <input class="inp" placeholder="公告标题" style="min-width:220px">
+          <select class="sel"><option>全部状态</option><option>已发布</option><option>草稿</option></select>
+          <button class="btn btn-ghost">查询</button>
+          <button class="btn btn-ghost">重置</button>
+        </div>
+
+        <table class="tb">
+          <thead><tr><th>标题</th><th>分类</th><th>状态</th><th>发布时间</th><th>阅读</th><th class="op">操作</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b style="font-weight:500">关于冬季空调制热专项检修的通知</b>
+                <div class="xs dim">入冬后空调制热故障集中，11 月起上门费按七折执行</div></td>
+              <td><span class="tag t-blue">服务通知</span></td>
+              <td><span class="tag t-green">已发布</span></td>
+              <td class="sm muted mono">2026-11-01 09:00</td>
+              <td class="num sm muted">218</td>
+              <td class="op"><a class="btn-text" href="#">编辑</a>　<a class="btn-text" href="#">下线</a></td>
+            </tr>
+            <tr>
+              <td><b style="font-weight:500">常见故障自检指南：空调不制冷先看这三处</b>
+                <div class="xs dim">滤网、室外机散热、遥控器模式，六成问题可自行排除</div></td>
+              <td><span class="tag t-gray">使用指南</span></td>
+              <td><span class="tag t-green">已发布</span></td>
+              <td class="sm muted mono">2026-10-24 15:30</td>
+              <td class="num sm muted">431</td>
+              <td class="op"><a class="btn-text" href="#">编辑</a>　<a class="btn-text" href="#">下线</a></td>
+            </tr>
+            <tr>
+              <td><b style="font-weight:500">国庆假期上门服务时间调整</b>
+                <div class="xs dim">10-01 至 10-03 仅接紧急工单，10-04 恢复正常</div></td>
+              <td><span class="tag t-blue">服务通知</span></td>
+              <td><span class="tag t-green">已发布</span></td>
+              <td class="sm muted mono">2026-09-26 10:00</td>
+              <td class="num sm muted">672</td>
+              <td class="op"><a class="btn-text" href="#">编辑</a>　<a class="btn-text" href="#">下线</a></td>
+            </tr>
+            <tr>
+              <td><b style="font-weight:500">备件价格调整说明（12 月起执行）</b>
+                <div class="xs dim">压缩机、主控板等大件上调 5%，其余不变</div></td>
+              <td><span class="tag t-yellow">价格说明</span></td>
+              <td><span class="tag t-gray">草稿</span></td>
+              <td class="sm muted mono">—</td>
+              <td class="num sm muted">—</td>
+              <td class="op"><a class="btn-text" href="#">编辑</a>　<a class="btn-text" style="color:#B8433A" href="#">删除</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="pager"><span>共 4 条</span>
+          <div class="pg"><a class="on" href="#">1</a></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
